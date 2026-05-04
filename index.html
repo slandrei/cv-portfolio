@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrei-Lucian Șestac | Fullstack Developer CV</title>
+    <meta name="description" content="Professional CV of Andrei-Lucian Șestac - Fullstack Developer with experience in React, Node.js, PHP, and WordPress.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #ffffff;
+            --sidebar-bg: #111111;
+            --accent-color: #f4b461;
+            --text-main: #333333;
+            --text-secondary: #666666;
+            --text-light: #ffffff;
+            --border-color: #eeeeee;
+            --sidebar-width: 320px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f5;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            display: flex;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: var(--primary-bg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            min-height: 100vh;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            width: var(--sidebar-width);
+            background-color: var(--sidebar-bg);
+            color: var(--text-light);
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .profile-section {
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid var(--accent-color);
+            object-fit: cover;
+            margin-bottom: 20px;
+            background: #222;
+        }
+
+        .sidebar-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .info-item svg {
+            width: 18px;
+            height: 18px;
+            color: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        .info-item a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .info-item a:hover {
+            color: var(--accent-color);
+        }
+
+        .education-item {
+            margin-bottom: 20px;
+        }
+
+        .edu-date {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .edu-title {
+            font-size: 0.95rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .edu-location {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-item {
+            margin-bottom: 15px;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: #333;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 3px;
+        }
+
+        /* Main Content Styling */
+        .main-content {
+            flex: 1;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-banner {
+            background: var(--accent-color);
+            padding: 50px 60px;
+            border-bottom-left-radius: 100px;
+            position: relative;
+        }
+
+        .header-banner h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #000;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .header-banner h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #000;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .content-padding {
+            padding: 40px 60px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #333;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .exp-role {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .exp-date {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .exp-company {
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+
+        .exp-details {
+            list-style-type: disc;
+            margin-left: 20px;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .exp-details li {
+            margin-bottom: 5px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .project-card {
+            padding: 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+        }
+
+        .project-title {
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .project-tech {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .project-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .appendix-wrapper {
+            max-width: 1000px;
+            margin: 0 auto 40px auto;
+            background: var(--primary-bg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 40px 60px;
+        }
+
+        @media (max-width: 850px) {
+            .cv-container {
+                flex-direction: column;
+                margin: 0;
+                border-radius: 0;
+            }
+            .sidebar {
+                width: 100%;
+                padding: 40px 20px;
+            }
+            .header-banner {
+                padding: 40px 20px;
+                border-bottom-left-radius: 0;
+            }
+            .content-padding {
+                padding: 40px 20px;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body { background: white; }
+            .cv-container { margin: 0; box-shadow: none; }
+            .header-banner { -webkit-print-color-adjust: exact; }
+            .sidebar { -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <img src="avatar.jpeg" alt="Andrei-Lucian Șestac" class="profile-img">
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Contact</h3>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <a href="mailto:alsestac826@gmail.com">alsestac826@gmail.com</a>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>(+40) 744227980</span>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Iași, Romania</span>
+                </div>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Education</h3>
+                <div class="education-item">
+                    <span class="edu-date">2014 – 2018</span>
+                    <div class="edu-title">Bachelor's Degree in Automatic Control and Applied Informatics</div>
+                    <div class="edu-location">"Gheorghe Asachi" Technical University of Iași</div>
+                </div>
+                <div class="education-item">
+                    <span class="edu-date">2010 – 2014</span>
+                    <div class="edu-title">High School Graduation Diploma</div>
+                    <div class="edu-location">"Dragoș Vodă" National College</div>
+                </div>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Languages</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Romanian</span>
+                        <span>Native</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>English</span>
+                        <span>B2 - Independent</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                </div>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Organisational Skills</h3>
+                <ul class="skill-list" style="font-size: 0.9rem; color: #ccc;">
+                    <li>• Communication</li>
+                    <li>• Teamwork</li>
+                    <li>• Physical Organization</li>
+                    <li>• Time Management</li>
+                    <li>• Work-life Balance</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Communication & Interpersonal</h3>
+                <p style="font-size: 0.9rem; color: #ccc; line-height: 1.5;">Ability to interact and effectively communicate with people from diverse backgrounds; very friendly and a good listener.</p>
+            </div>
+
+            <div class="sidebar-block">
+                <h3 class="sidebar-title">Job-related Skills</h3>
+                <ul class="skill-list" style="font-size: 0.9rem; color: #ccc;">
+                    <li>• Ability to Learn & Adapt Quickly</li>
+                    <li>• Mentoring: Responsible for training and onboarding newcomers.</li>
+                    <li>• Adaptability</li>
+                    <li>• Critical Thinking & Problem Solving</li>
+                    <li>• Communication</li>
+                    <li>• Creativity</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header-banner">
+                <h1>Andrei-Lucian Șestac</h1>
+                <h2>Fullstack Developer</h2>
+            </header>
+
+            <div class="content-padding">
+                <section class="section">
+                    <h3 class="section-title">Summary</h3>
+                    <p>Hi, I’m a Full-stack Developer with a strong focus on building high-performance, user-friendly web applications and WordPress products. I currently work at Extend Themes, where I contribute to the development of plugins and themes, including the Kubio AI Builder and multiple themes listed in the top 50 of the WordPress repository.</p>
+                    <p style="margin-top: 10px;">My work includes implementing new features, fixing bugs, building custom UI components, and delivering responsive, accessible web experiences. I enjoy working on both the front-end and back-end, and I’m always eager to learn new technologies and improve my skills.</p>
+                    <p style="margin-top: 10px;">Outside of work, I enjoy playing football, which keeps me active and helps build team spirit—values I also carry into my work. I love spending time outdoors, whether it’s hiking, biking, or just taking a walk to clear my mind and recharge. I also enjoy playing social games with friends, which helps me stay connected and think creatively.</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">Work Experience</h3>
+                    
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <span class="exp-role">Fullstack Developer</span>
+                            <span class="exp-date">Jun 2021 – Present</span>
+                        </div>
+                        <div class="exp-company">Extend Themes</div>
+                        <p style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-secondary);">At Extend Themes, I work on the development and maintenance of advanced WordPress products, including themes, plugins and some internal tools. My work focuses on delivering clean, functional, and scalable code for both back-end and front-end components.</p>
+                        <ul class="exp-details">
+                            <li><strong>WordPress Ecosystem:</strong> Developed and maintained complex themes and plugins, delivering scalable and performant code.</li>
+                            <li><strong>Kubio AI Builder:</strong> Implemented new features for this AI-powered builder, optimized performance, and resolved bugs in an Agile workflow.</li>
+                            <li><strong>Espresso AI:</strong> Built a dynamic pricing slider and a responsive interactive interface for monthly/yearly billing options.</li>
+                            <li><strong>WordPress Themes:</strong> Created modern responsive themes (Kubio, Silverstorm, Vertice, Dazel) with a focus on custom Gutenberg blocks, mobile optimization, and WCAG standards.</li>
+                            <li><strong>Infrastructure & Tools:</strong> Utilized AWS S3, Jenkins, Git, and Linux for efficient CI/CD processes and deployment.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <span class="exp-role">Software Developer</span>
+                            <span class="exp-date">Nov 2018 – Jun 2021</span>
+                        </div>
+                        <div class="exp-company">EXPLEO, Iași</div>
+                        <ul class="exp-details">
+                            <li><strong>Model Based Development (18 months):</strong> Development using Matlab/Simulink, CANalyzer, and Synergy for automotive lighting and wiping systems (front and back). Responsible for bug analysis, resolution, and feature implementation.</li>
+                            <li><strong>Embedded Software Engineer (2 months):</strong> C development on Linux systems (Eclipse IDE) for automotive comfort systems. Created and tested server-client applications on Raspberry PI 3 to simulate Ethernet communication for driver and passenger seat adjustments.</li>
+                            <li><strong>Software Tester (10 months):</strong> Developed and executed MIL (Model-in-the-Loop) test cases for various automotive systems.</li>
+                            <li><strong>Mentoring:</strong> Responsible for training newcomers in Model-Based Development (MBD), MIL testing, and bug fixing.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <span class="exp-role">Internship C++ & Bachelor Project</span>
+                            <span class="exp-date">Nov 2017 – Jul 2018</span>
+                        </div>
+                        <div class="exp-company">CENIT, Iași</div>
+                        <ul class="exp-details">
+                            <li><strong>Bachelor Project:</strong> Created a software application to automatically generate technical documentation for production cells shaped and simulated on the Cenit FastSuite Edition 2 platform.</li>
+                            <li><strong>C++ Development:</strong> Intensive training in C++ programming language and task resolution within the development of the Cenit FastSuite Edition 2 manufacturing simulation platform.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">Key Projects</h3>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-title">Oferta Curentă</div>
+                            <p class="project-desc">Fullstack discount aggregator app built with Next.js and Supabase.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Receipt Scanner Xtra</div>
+                            <p class="project-desc">Mobile expense tracker with OCR and offline database.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Admin Dashboard</div>
+                            <p class="project-desc">Internal AI tool for flyer management using Gemini AI.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Kubio AI Builder</div>
+                            <p class="project-desc">AI-powered WordPress site builder with advanced UI features.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Digital Horeca</div>
+                            <p class="project-desc">Complete web design & digital menu solutions for restaurants.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">mihaelafretz.de</div>
+                            <p class="project-desc">Professional medical website for a family doctor in Germany.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Espresso AI</div>
+                            <p class="project-desc">Dynamic pricing and billing system for AI products.</p>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-title">Bachelor Project</div>
+                            <p class="project-desc">Automated documentation generator for manufacturing simulation.</p>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 15px; font-style: italic;">Detailed information and screenshots for each project are available in the <a href="#appendix" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Project Appendix</a> below.</p>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">Capabilities</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                        <div>
+                            <h4 style="font-size: 0.95rem; margin-bottom: 15px; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px;">Development</h4>
+                            <div class="skills-container">
+                                <span class="tag">React</span>
+                                <span class="tag">NextJs</span>
+                                <span class="tag">Gemini AI</span>
+                                <span class="tag">React Native</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">WordPress</span>
+                                <span class="tag">WooCommerce</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">Laravel</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 0.95rem; margin-bottom: 15px; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px;">Tools & Cloud</h4>
+                            <div class="skills-container">
+                                <span class="tag">Git</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">Jenkins</span>
+                                <span class="tag">AWS</span>
+                                <span class="tag">Linux</span>
+                                <span class="tag">Windows</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 0.95rem; margin-bottom: 15px; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px;">Styling</h4>
+                            <div class="skills-container">
+                                <span class="tag">CSS</span>
+                                <span class="tag">SCSS</span>
+                                <span class="tag">TailwindCSS</span>
+                                <span class="tag">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 0.95rem; margin-bottom: 15px; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px;">Other Technologies</h4>
+                            <div class="skills-container">
+                                <span class="tag">C/C++</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Supabase</span>
+                                <span class="tag">WatermelonDB</span>
+                                <span class="tag">Matlab/Simulink</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 20px; font-style: italic;">Related tools & technologies</p>
+                </section>
+
+                <section class="section" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); font-style: italic;">References available upon request.</p>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Appendix: Detailed Projects -->
+    <div class="appendix-wrapper">
+        <section class="section" id="appendix" style="background: #fafafa; padding: 40px; border-radius: 8px; border: 1px solid #eee;">
+            <h3 class="section-title" style="color: #333; border-bottom: 2px solid var(--accent-color);">Project Appendix</h3>
+            
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Oferta Curentă - Market Discount Aggregator</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># NextJs</span>
+                    <span># Supabase</span>
+                    <span># TailwindCSS</span>
+                    <span># Design</span>
+                    <span># AWS S3</span>
+                    <span># Deployment</span>
+                    <span># SEO</span>
+                    <span># GoogleAdsense</span>
+                    <span># VPS</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">Oferta Curentă is a fullstack web application that aggregates supermarket flyers, extracting and organizing individual product deals into a searchable, real-time interface. Built with <strong>Next.js</strong> and <strong>Supabase</strong>, the platform handles authentication, complex data filtering, and real-time shopping list updates.</p>
+                <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
+                    <li><strong>Fullstack Development:</strong> End-to-end implementation using modern frameworks and real-time backend services.</li>
+                    <li><strong>Infrastructure:</strong> Self-hosted on a managed VPS with custom deployment pipelines and domain management.</li>
+                    <li><strong>User Experience:</strong> Features interactive flyers, product sorting by discount rate, and personalized shopping lists.</li>
+                </ul>
+                <img src="images/oferta-curenta.png" alt="Oferta Curentă Web App" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Mobile App for Expense Tracking (Receipt Scanner Xtra)</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># ReactNative</span>
+                    <span># Expo</span>
+                    <span># WatermelonDB</span>
+                    <span># OCR</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">Receipt Scanner Xtra is a mobile application designed to help users track their spending by scanning and recording receipts. Built with <strong>React Native</strong> using <strong>Expo</strong>, the app provides a seamless cross-platform experience and uses <strong>WatermelonDB</strong> for high-performance offline data storage.</p>
+                <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
+                    <li><strong>OCR Extraction:</strong> Automatic product and price extraction from physical receipts.</li>
+                    <li><strong>Offline-First:</strong> Reliable data storage and management using WatermelonDB.</li>
+                    <li><strong>Insights:</strong> Detailed spending statistics and budget management features.</li>
+                </ul>
+                <img src="images/receipt-tracker-xtra.png" alt="Receipt Scanner Xtra Mobile App" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Admin Panel for Flyer & Product Management</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># Gemini AI</span>
+                    <span># NextJs</span>
+                    <span># TailwindCSS</span>
+                    <span># Supabase</span>
+                    <span># Design</span>
+                    <span># AWS S3</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">The Dashboard for Oferta Curentă is a powerful internal tool designed to manage and streamline flyer and product data. A core feature is the integration with <strong>Gemini AI</strong>, which enables automatic scanning and extraction of product details from uploaded flyer images, significantly improving data accuracy and reducing manual work.</p>
+                <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
+                    <li><strong>AI Integration:</strong> Automated product extraction using Gemini AI from flyer images.</li>
+                    <li><strong>Content Management:</strong> Tools for manual review, editing, and organizing the product database.</li>
+                    <li><strong>Scalable Storage:</strong> Reliable image handling and storage using AWS S3.</li>
+                </ul>
+                <img src="images/dashboard-oferta-curenta.png" alt="Admin Dashboard" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Digital Horeca - Restaurant Web Solutions</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># WordPress</span>
+                    <span># WebDesign</span>
+                    <span># SEO</span>
+                    <span># Hosting</span>
+                    <span># QRMenu</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">Digital Horeca is a specialized service providing complete web design and implementation for the hospitality industry. I developed professional WordPress websites featuring digital QR menus and integrated reservation systems, focusing on premium presentation and user engagement.</p>
+                <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
+                    <li><strong>Professional Design:</strong> High-end WordPress implementation tailored for restaurant branding.</li>
+                    <li><strong>Digital Menu:</strong> Interactive QR-code based menus for a modern, touchless dining experience.</li>
+                    <li><strong>Compliance & SEO:</strong> Optimized for visibility with integrated SSL, GDPR, and SEO best practices.</li>
+                    <li><strong>Full Service:</strong> Managed domain registration, hosting, and ongoing technical support.</li>
+                </ul>
+                <img src="images/digital-horeca.png" alt="Digital Horeca Landing Page" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Website for a Family Doctor (mihaelafretz.de)</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># WordPress</span>
+                    <span># SEO</span>
+                    <span># GoogleAnalytics</span>
+                    <span># Hosting</span>
+                    <span># SetupDomain</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">I designed and fully implemented several key pages of mihaelafretz.de, a professional website for a family doctor based in Germany. This project included both the creative design and technical development of the site using WordPress. I personally purchased and configured the domain, set up hosting, and ensured the site was indexed by Google for visibility. Additionally, I integrated Google Analytics to enable traffic tracking and performance insights.</p>
+                <img src="images/mihaela-fretz.png" alt="Family Doctor Website" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 15px; font-weight: 700;">Kubio AI Builder</h4>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">I developed and implemented key features to enhance the user experience of this AI-powered WordPress builder, ensuring a modern and intuitive interface. My role involved resolving complex bugs and optimizing performance across multiple major plugin releases. Collaborating within an Agile environment, I worked closely with designers and developers to deliver a high-quality, scalable product.</p>
+                <img src="images/kubio-ai-builder.png" alt="Kubio AI Builder" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">WordPress Themes</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># PHP</span>
+                    <span># Javascript</span>
+                    <span># SCSS</span>
+                    <span># Jenkins</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">Developed multiple modern, responsive WordPress themes tailored for different industries. Responsibilities included custom Gutenberg block development, mobile optimization, and adherence to WordPress and WCAG standards.</p>
+                <img src="images/kubio-themes.png" alt="WordPress Themes Showcase" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item" >
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 15px; font-weight: 700;">Espresso AI - Pricing Component</h4>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">Designed and built the dynamic pricing slider for Espresso AI. This component allows users to interactively explore pricing tiers based on their specific needs, integrating complex logic for monthly vs. annual billing cycles with real-time visual updates.</p>
+                <img src="images/espresso-ai.png" alt="Espresso AI Pricing Component" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+
+        </section>
+    </div>
+</body>
+</html>
