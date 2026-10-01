@@ -3,10 +3,8 @@
     {
       "name": "Default",
       "files": [
-        "abc.txt",
-        ".vscode/changelists.json",
-        "docs/cv-build-guide.md",
-        "ai-readable-cv.html"
+        "ai-readable-cv.html",
+        ".vscode/changelists.json"
       ]
     }
   ],
