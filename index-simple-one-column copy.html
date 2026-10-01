@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrei-Lucian Șestac | Full-Stack Developer CV</title>
+    <meta name="description" content="Professional CV of Andrei-Lucian Șestac - Full-Stack Developer with experience in React, Next.js, Node.js, TypeScript, PHP, and WordPress.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #ffffff;
+            --page-bg: #f3f4f6;
+            --accent-color: #f4b461;
+            --accent-hover: #e59838;
+            --text-main: #1f2937;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --border-color: #e5e7eb;
+            --border-subtle: #f3f4f6;
+            --tag-bg: #f3f4f6;
+            --tag-text: #374151;
+            --card-bg: #fafafa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--page-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 1-Column Master Container */
+        .cv-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--primary-bg);
+            overflow: hidden;
+        }
+
+        /* Header / Hero Section */
+        .cv-header {
+            background: #111111;
+            color: #ffffff;
+            padding: 40px 48px;
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            border-bottom: 4px solid var(--accent-color);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-color);
+            object-fit: cover;
+            flex-shrink: 0;
+            background: #222;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .header-name {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .header-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            font-size: 0.9rem;
+        }
+
+        .contact-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #d1d5db;
+        }
+
+        .contact-item svg {
+            width: 17px;
+            height: 17px;
+            color: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        .contact-item a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Main Body Content */
+        .cv-body {
+            padding: 44px 48px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section:last-of-type {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #111827;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #111827;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: var(--accent-color);
+            margin-left: auto;
+        }
+
+        /* Summary */
+        .summary-text p {
+            color: var(--text-main);
+            font-size: 0.975rem;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .summary-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Capabilities Grid */
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .cap-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px 18px;
+        }
+
+        .cap-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #b45309;
+            margin-bottom: 12px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            color: var(--tag-text);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.825rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        /* Work Experience */
+        .experience-item {
+            margin-bottom: 28px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .experience-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-bottom: 2px;
+        }
+
+        .exp-role {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .exp-date {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .exp-company {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #b45309;
+            margin-bottom: 10px;
+        }
+
+        .exp-lead-text {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .exp-subtitle {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-top: 10px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .exp-details {
+            list-style-type: disc;
+            margin-left: 22px;
+            font-size: 0.925rem;
+            color: var(--text-main);
+            line-height: 1.65;
+            margin-bottom: 8px;
+        }
+
+        .exp-details li {
+            margin-bottom: 5px;
+        }
+
+        .exp-note {
+            display: inline-block;
+            font-size: 0.825rem;
+            font-weight: 500;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 6px;
+        }
+
+        /* Key Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .project-card {
+            padding: 16px 18px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 6px;
+        }
+
+        .project-desc {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Education */
+        .education-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .education-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-color);
+            border-radius: 8px;
+            padding: 16px 18px;
+        }
+
+        .edu-date {
+            font-size: 0.825rem;
+            color: #b45309;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .edu-title {
+            font-size: 0.975rem;
+            font-weight: 700;
+            color: #111827;
+            line-height: 1.35;
+            margin-bottom: 6px;
+        }
+
+        .edu-location {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Additional Skills & Languages Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .sub-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .sub-card-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #111827;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .lang-item {
+            margin-bottom: 12px;
+        }
+
+        .lang-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .lang-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: #e5e7eb;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 3px;
+        }
+
+        .bullet-list {
+            list-style: none;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 16px;
+            margin-bottom: 6px;
+        }
+
+        .bullet-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        /* References */
+        .references-section {
+            border-top: 1px solid var(--border-color);
+            padding-top: 18px;
+            margin-top: 10px;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Appendix */
+        .appendix-wrapper {
+            display: none;
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--primary-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            overflow: hidden;
+        }
+
+        .appendix-inner {
+            padding: 44px 48px;
+        }
+
+        .appendix-item {
+            margin-bottom: 44px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .appendix-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .appendix-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #111827;
+            margin-bottom: 8px;
+        }
+
+        .tag-cloud {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+            font-size: 0.825rem;
+            color: #4b5563;
+            font-weight: 500;
+        }
+
+        .appendix-desc {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--text-main);
+            margin-bottom: 14px;
+        }
+
+        .appendix-desc a {
+            color: #b45309;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .appendix-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-top: 16px;
+        }
+
+        .new-page {
+            break-before: page;
+            page-break-before: always;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .cv-container, .appendix-wrapper {
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .cv-header {
+                padding: 30px 24px;
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+
+            .contact-info {
+                justify-content: center;
+            }
+
+            .cv-body, .appendix-inner {
+                padding: 30px 20px;
+            }
+
+            .capabilities-grid,
+            .projects-grid,
+            .education-grid,
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .exp-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 2px;
+            }
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                background: #ffffff;
+                color: #000000;
+            }
+
+            .cv-container, .appendix-wrapper {
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .cv-header {
+                background: #111111 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                padding: 28px 32px;
+            }
+
+            .cv-body, .appendix-inner {
+                padding: 24px 32px;
+            }
+
+            .experience-item,
+            .education-card,
+            .project-card,
+            .cap-card,
+            .sub-card,
+            .appendix-item {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .new-page {
+                break-before: page;
+                page-break-before: always;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Unified 1-Column Header -->
+        <header class="cv-header">
+            <img src="avatar.jpeg" alt="Andrei-Lucian Șestac" class="profile-img">
+            <div class="header-content">
+                <h1 class="header-name">Andrei-Lucian Șestac</h1>
+                <h2 class="header-title">Full-Stack Developer</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <a href="mailto:alsestac826@gmail.com">alsestac826@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>(+40) 744 227 980</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Iași, Romania</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 1-Column Main Body -->
+        <main class="cv-body">
+            <!-- Summary -->
+            <section class="section">
+                <h3 class="section-title">Summary</h3>
+                <div class="summary-text">
+                    <p>Hi, I am a Lead Full-Stack Developer with more than 5 years of experience engineering advanced WordPress products, page-builder ecosystems and SaaS platforms.</p>
+                    <p>Recently, I architected and built Meniola.ro, a complex Digital Menu SaaS. Working closely with product and design teams, I translated market-fit strategies into a scalable, real-time system using Next.js, TypeScript, and Supabase. My work covered the full application life cycle: implementing complete Stripe subscription models, building advanced multi-location inventory dashboards, creating custom QR generators, and optimizing client-facing catalogs as PWAs. I also engineered a decoupled infrastructure, using Next.js rewrites to serve an external WordPress marketing site seamlessly on the main domain.</p>
+                    <p>Prior to this, I spent 5 years at Extend Studio developing top-tier themes and plugins. I engineered core components for the Kubio AI Builder, built dynamic full-stack interfaces like the Espresso AI interactive billing engine, and developed multiple commercial themes ranked in the top 50 of the WordPress repository. This role focused on custom Gutenberg block development, AWS/Jenkins CI/CD automation, performance optimization, and strict WCAG accessibility compliance.</p>
+                    <p>Outside of engineering, I play football, which reinforces the collaboration and team dynamics I bring to production environments. I also stay active outdoors hiking or biking, and enjoy social games with friends to keep my creative thinking sharp.</p>
+                </div>
+            </section>
+
+            <!-- Capabilities -->
+            <section class="section">
+                <h3 class="section-title">Capabilities</h3>
+                <div class="capabilities-grid">
+                    <div class="cap-card">
+                        <h4 class="cap-title">Development</h4>
+                        <div class="skills-container">
+                            <span class="tag">React</span>
+                            <span class="tag">NextJs</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">Expo</span>
+                            <span class="tag">REST API / GraphQL</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">WordPress</span>
+                            <span class="tag">WooCommerce</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Progressive Web Apps</span>
+                            <span class="tag">Artificial Intelligence</span>
+                        </div>
+                    </div>
+
+                    <div class="cap-card">
+                        <h4 class="cap-title">Tools & Cloud</h4>
+                        <div class="skills-container">
+                            <span class="tag">Git</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Jenkins</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">VPS</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">MacOS</span>
+                            <span class="tag">Windows</span>
+                        </div>
+                    </div>
+
+                    <div class="cap-card">
+                        <h4 class="cap-title">Styling</h4>
+                        <div class="skills-container">
+                            <span class="tag">CSS</span>
+                            <span class="tag">SCSS</span>
+                            <span class="tag">TailwindCSS</span>
+                            <span class="tag">Shadcn UI</span>
+                        </div>
+                    </div>
+
+                    <div class="cap-card">
+                        <h4 class="cap-title">Other Technologies</h4>
+                        <div class="skills-container">
+                            <span class="tag">SQL</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Supabase</span>
+                            <span class="tag">Prisma</span>
+                            <span class="tag">Stripe</span>
+                            <span class="tag">Neon</span>
+                            <span class="tag">WatermelonDB</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Work Experience -->
+            <section class="section">
+                <h3 class="section-title">Work Experience</h3>
+
+                <!-- Meniola.ro -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span class="exp-role">Lead Full-Stack Developer</span>
+                        <span class="exp-date">Apr 2026 - Present</span>
+                    </div>
+                    <div class="exp-company">at Meniola.ro</div>
+                    <p class="exp-lead-text">Developed a complex Digital Menu platform for restaurants, cafes, bars, local producers, and handmade creators, enabling menu digitization via QR codes. The project was executed in a collaborative workflow, transforming product strategy and design concepts into a robust and scalable technical solution.</p>
+
+                    <strong class="exp-subtitle">Collaboration and Product Management</strong>
+                    <ul class="exp-details">
+                        <li>Worked closely with a Product Manager and a Designer to define the product roadmap, prioritizing features based on a market-fit audit and clearly defined business strategies.</li>
+                        <li>Translated design prototypes into reusable components using Tailwind CSS and Shadcn UI, ensuring a consistent and intuitive user experience (UX) across all application modules.</li>
+                        <li>Configured the project architecture so the homepage is served from an external WordPress instance, allowing the marketing team to manage content independently, while the SaaS application runs on the same main domain using Next.js rewrites.</li>
+                    </ul>
+
+                    <strong class="exp-subtitle">Technical Responsibilities and Achievements</strong>
+                    <ul class="exp-details">
+                        <li>Development with Next.js (App Router), TypeScript, and Supabase for high-performance real-time data management.</li>
+                        <li>Implementation of the subscription and payment system via Stripe, including upgrade/downgrade logic and billing cycle management.</li>
+                        <li>Advanced control panel for managing locations, operating hours, legal data, and product stock with complex attributes and allergens compliant with current legislation.</li>
+                        <li>Development of a product catalog optimized as a Progressive Web App (PWA) and a customizable QR code generator for quick menu access.</li>
+                        <li>Integration of an automated system featuring over 15 email templates for transactions and onboarding, plus support for ordering directly via WhatsApp.</li>
+                    </ul>
+
+                    <span class="exp-note">* Under continuous development, new features will be implemented gradually.</span>
+                </div>
+
+                <!-- Extend Studio -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span class="exp-role">Full-Stack Developer</span>
+                        <span class="exp-date">Jun 2021 – May 2026</span>
+                    </div>
+                    <div class="exp-company">at Extend Studio</div>
+                    <p class="exp-lead-text">At Extend Studio, I work on the development and maintenance of advanced WordPress products, including themes, plugins and some internal tools. My work focuses on delivering clean, functional, and scalable code for both back-end and front-end components.</p>
+                    <ul class="exp-details">
+                        <li><strong>WordPress Ecosystem:</strong> Developed and maintained complex themes and plugins, delivering scalable and performant code.</li>
+                        <li><strong>Kubio AI Builder:</strong> Implemented new features for this AI-powered builder, optimized performance, and resolved bugs in an Agile workflow.</li>
+                        <li><strong>Espresso AI:</strong> Built a dynamic pricing slider and a responsive interactive interface for monthly/yearly billing options.</li>
+                        <li><strong>WordPress Themes:</strong> Created modern responsive themes (Kubio, Silverstorm, Vertice, Dazel) with a focus on custom Gutenberg blocks, mobile optimization, and WCAG standards.</li>
+                        <li><strong>Infrastructure & Tools:</strong> Utilized AWS S3, Jenkins, Git, and Linux for efficient CI/CD processes and deployment.</li>
+                    </ul>
+                </div>
+
+                <!-- EXPLEO -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span class="exp-role">Software Developer</span>
+                        <span class="exp-date">Nov 2018 – Jun 2021</span>
+                    </div>
+                    <div class="exp-company">at EXPLEO, Iași</div>
+                    <ul class="exp-details">
+                        <li><strong>Model Based Development (18 months):</strong> Development using Matlab/Simulink, CANalyzer, and Synergy for automotive lighting and wiping systems (front and back). Responsible for bug analysis, resolution, and feature implementation.</li>
+                        <li><strong>Embedded Software Engineer (2 months):</strong> C development on Linux systems (Eclipse IDE) for automotive comfort systems. Created and tested server-client applications on Raspberry PI 3 to simulate Ethernet communication for driver and passenger seat adjustments.</li>
+                        <li><strong>Software Tester (10 months):</strong> Developed and executed MIL (Model-in-the-Loop) test cases for various automotive systems.</li>
+                        <li><strong>Mentoring:</strong> Responsible for training newcomers in Model-Based Development (MBD), MIL testing, and bug fixing.</li>
+                    </ul>
+                </div>
+
+                <!-- CENIT -->
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span class="exp-role">Internship C++ & Bachelor Project</span>
+                        <span class="exp-date">Nov 2017 – Jul 2018</span>
+                    </div>
+                    <div class="exp-company">at CENIT, Iași</div>
+                    <ul class="exp-details">
+                        <li><strong>Bachelor Project:</strong> Created a software application to automatically generate technical documentation for production cells shaped and simulated on the Cenit FastSuite Edition 2 platform.</li>
+                        <li><strong>C++ Development:</strong> Intensive training in C++ programming language and task resolution within the development of the Cenit FastSuite Edition 2 manufacturing simulation platform.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Key Projects -->
+            <section class="section">
+                <h3 class="section-title">Key Projects</h3>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-title">Meniola.ro</div>
+                        <p class="project-desc">A complex Digital Menu platform for restaurants, cafes, bars, local producers, and handmade creators, enabling menu digitization via QR codes.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Leonidas - Ciocolaterie Online</div>
+                        <p class="project-desc">Custom WooCommerce development and UI optimization for a premium chocolate retailer.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Oferta Curentă</div>
+                        <p class="project-desc">Full-Stack discount aggregator app built with Next.js and Supabase.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Receipt Scanner Xtra</div>
+                        <p class="project-desc">Mobile expense tracker with OCR and offline database.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Admin Dashboard</div>
+                        <p class="project-desc">Internal AI tool for flyer management using Gemini AI.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Digital Horeca</div>
+                        <p class="project-desc">Complete web design & digital menu solutions for restaurants.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">mihaelafretz.de</div>
+                        <p class="project-desc">Professional medical website for a family doctor in Germany.</p>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-title">Kubio AI Builder</div>
+                        <p class="project-desc">AI-powered WordPress site builder with advanced UI features.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section class="section">
+                <h3 class="section-title">Education</h3>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <span class="edu-date">2014 – 2018</span>
+                        <div class="edu-title">Bachelor's Degree in Automatic Control and Applied Informatics</div>
+                        <div class="edu-location">"Gheorghe Asachi" Technical University of Iași</div>
+                    </div>
+                    <div class="education-card">
+                        <span class="edu-date">2010 – 2014</span>
+                        <div class="edu-title">High School Graduation Diploma</div>
+                        <div class="edu-location">"Dragoș Vodă" National College</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Languages & Competencies -->
+            <section class="section">
+                <h3 class="section-title">Languages & Competencies</h3>
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="sub-card">
+                        <h4 class="sub-card-title">Languages</h4>
+                        <div class="lang-item">
+                            <div class="lang-header">
+                                <span>Romanian</span>
+                                <span>Native</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                        </div>
+                        <div class="lang-item">
+                            <div class="lang-header">
+                                <span>English</span>
+                                <span>B2 - Independent</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Organisational & Interpersonal -->
+                    <div class="sub-card">
+                        <h4 class="sub-card-title">Organisational & Interpersonal</h4>
+                        <ul class="bullet-list">
+                            <li><strong>Leadership & Mentoring:</strong> Responsible for training & onboarding newcomers.</li>
+                            <li><strong>Collaboration:</strong> Excellent teamwork, cross-functional communication & good listener.</li>
+                            <li><strong>Execution:</strong> Fast learner, critical thinking, problem-solving, and adaptability.</li>
+                            <li><strong>Productivity:</strong> Time management, physical organization, and work-life balance.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- References -->
+            <section class="references-section">
+                References available upon request.
+            </section>
+        </main>
+    </div>
+
+    <!-- Appendix: Detailed Projects Showcase -->
+    <div class="appendix-wrapper">
+        <div class="appendix-inner">
+            <section class="section new-page" id="appendix">
+                <h3 class="section-title">Project Appendix</h3>
+
+                <!-- Meniola -->
+                <div class="appendix-item">
+                    <h4 class="appendix-title">Meniola.ro</h4>
+                    <div class="tag-cloud">
+                        <span># Next.js</span>
+                        <span># Typescript</span>
+                        <span># Supabase</span>
+                        <span># PWA</span>
+                        <span># TailwindCSS</span>
+                        <span># Shadcn UI</span>
+                        <span># Stripe</span>
+                    </div>
+                    <p class="appendix-desc">
+                        This is an active project and can be accessed at <a href="https://meniola.ro?utm_source=cv-portfolio" target="_blank" rel="noopener noreferrer">meniola.ro</a>.
+                    </p>
+                    <img src="images/meniola.png" alt="Meniola.ro" class="appendix-img">
+                </div>
+
+                <!-- Leonidas -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Leonidas - CiocolaterieOnline.ro</h4>
+                    <div class="tag-cloud">
+                        <span># WordPress</span>
+                        <span># WooCommerce</span>
+                        <span># PHP</span>
+                        <span># JavaScript</span>
+                        <span># ERPIntegration</span>
+                        <span># UIUX</span>
+                    </div>
+                    <p class="appendix-desc">I was responsible for the technical enhancement and maintenance of the Leonidas Romania e-commerce platform. My role focused on developing custom <strong>WooCommerce</strong> features, optimizing high-conversion checkout flows, and managing large-scale seasonal campaigns.</p>
+                    <ul class="exp-details">
+                        <li><strong>Campaign Management:</strong> Developed a reusable <strong>Black Friday landing page</strong> system with pre-access functionality and custom promotional labeling.</li>
+                        <li><strong>Checkout Optimization:</strong> Implemented a multi-step authentication wizard and login redirects from the cart to streamline the user journey.</li>
+                        <li><strong>Custom Development:</strong> Built a "Recently Viewed Products" history and an extended delivery date picker with specialized logic for high-traffic periods.</li>
+                        <li><strong>Integrations & APIs:</strong> Integrated the <strong>ANAF API</strong> for VAT verification and resolved critical payment gateway validation issues.</li>
+                        <li><strong>Systems Maintenance:</strong> Managed ERP data synchronization and coordinated staging-to-production deployments for stable live performance.</li>
+                    </ul>
+                    <img src="images/leonidas.png" alt="Leonidas Ciocolaterie Online" class="appendix-img">
+                </div>
+
+                <!-- Oferta Curenta -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Oferta Curentă - Market Discount Aggregator</h4>
+                    <div class="tag-cloud">
+                        <span># NextJs</span>
+                        <span># Supabase</span>
+                        <span># TailwindCSS</span>
+                        <span># Design</span>
+                        <span># AWS S3</span>
+                        <span># Deployment</span>
+                        <span># SEO</span>
+                        <span># GoogleAdsense</span>
+                        <span># VPS</span>
+                    </div>
+                    <p class="appendix-desc">Oferta Curentă is a fullstack web application that aggregates supermarket flyers, extracting and organizing individual product deals into a searchable, real-time interface. Built with <strong>Next.js</strong> and <strong>Supabase</strong>, the platform handles authentication, complex data filtering, and real-time shopping list updates.</p>
+                    <ul class="exp-details">
+                        <li><strong>Full-Stack Development:</strong> End-to-end implementation using modern frameworks and real-time backend services.</li>
+                        <li><strong>Infrastructure:</strong> Self-hosted on a managed VPS with custom deployment pipelines and domain management.</li>
+                        <li><strong>User Experience:</strong> Features interactive flyers, product sorting by discount rate, and personalized shopping lists.</li>
+                    </ul>
+                    <img src="images/oferta-curenta.png" alt="Oferta Curentă Web App" class="appendix-img">
+                </div>
+
+                <!-- Receipt Scanner Xtra -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Mobile App for Expense Tracking (Receipt Scanner Xtra)</h4>
+                    <div class="tag-cloud">
+                        <span># ReactNative</span>
+                        <span># Expo</span>
+                        <span># WatermelonDB</span>
+                        <span># OCR</span>
+                    </div>
+                    <p class="appendix-desc">Receipt Scanner Xtra is a mobile application designed to help users track their spending by scanning and recording receipts. Built with <strong>React Native</strong> using <strong>Expo</strong>, the app provides a seamless cross-platform experience and uses <strong>WatermelonDB</strong> for high-performance offline data storage.</p>
+                    <ul class="exp-details">
+                        <li><strong>OCR Extraction:</strong> Automatic product and price extraction from physical receipts.</li>
+                        <li><strong>Offline-First:</strong> Reliable data storage and management using WatermelonDB.</li>
+                        <li><strong>Insights:</strong> Detailed spending statistics and budget management features.</li>
+                    </ul>
+                    <img src="images/receipt-tracker-xtra.png" alt="Receipt Scanner Xtra Mobile App" class="appendix-img">
+                </div>
+
+                <!-- Dashboard Oferta Curenta -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Admin Panel for Flyer & Product Management</h4>
+                    <div class="tag-cloud">
+                        <span># Gemini AI</span>
+                        <span># NextJs</span>
+                        <span># TailwindCSS</span>
+                        <span># Supabase</span>
+                        <span># Design</span>
+                        <span># AWS S3</span>
+                    </div>
+                    <p class="appendix-desc">The Dashboard for Oferta Curentă is a powerful internal tool designed to manage and streamline flyer and product data. A core feature is the integration with <strong>Gemini AI</strong>, which enables automatic scanning and extraction of product details from uploaded flyer images, significantly improving data accuracy and reducing manual work.</p>
+                    <ul class="exp-details">
+                        <li><strong>AI Integration:</strong> Automated product extraction using Gemini AI from flyer images.</li>
+                        <li><strong>Content Management:</strong> Tools for manual review, editing, and organizing the product database.</li>
+                        <li><strong>Scalable Storage:</strong> Reliable image handling and storage using AWS S3.</li>
+                    </ul>
+                    <img src="images/dashboard-oferta-curenta.png" alt="Admin Dashboard" class="appendix-img">
+                </div>
+
+                <!-- Digital Horeca -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Digital Horeca - Restaurant Web Solutions</h4>
+                    <div class="tag-cloud">
+                        <span># WordPress</span>
+                        <span># WebDesign</span>
+                        <span># SEO</span>
+                        <span># Hosting</span>
+                        <span># QRMenu</span>
+                    </div>
+                    <p class="appendix-desc">Digital Horeca is a specialized service providing complete web design and implementation for the hospitality industry. I developed professional WordPress websites featuring digital QR menus and integrated reservation systems, focusing on premium presentation and user engagement.</p>
+                    <ul class="exp-details">
+                        <li><strong>Professional Design:</strong> High-end WordPress implementation tailored for restaurant branding.</li>
+                        <li><strong>Digital Menu:</strong> Interactive QR-code based menus for a modern, touchless dining experience.</li>
+                        <li><strong>Compliance & SEO:</strong> Optimized for visibility with integrated SSL, GDPR, and SEO best practices.</li>
+                        <li><strong>Full Service:</strong> Managed domain registration, hosting, and ongoing technical support.</li>
+                    </ul>
+                    <img src="images/digital-horeca.png" alt="Digital Horeca Landing Page" class="appendix-img">
+                </div>
+
+                <!-- mihaelafretz.de -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Website for a Family Doctor (mihaelafretz.de)</h4>
+                    <div class="tag-cloud">
+                        <span># WordPress</span>
+                        <span># SEO</span>
+                        <span># GoogleAnalytics</span>
+                        <span># Hosting</span>
+                        <span># SetupDomain</span>
+                    </div>
+                    <p class="appendix-desc">I designed and fully implemented several key pages of mihaelafretz.de, a professional website for a family doctor based in Germany. This project included both the creative design and technical development of the site using WordPress. I personally purchased and configured the domain, set up hosting, and ensured the site was indexed by Google for visibility. Additionally, I integrated Google Analytics to enable traffic tracking and performance insights.</p>
+                    <img src="images/mihaela-fretz.png" alt="Family Doctor Website" class="appendix-img">
+                </div>
+
+                <!-- Kubio AI Builder -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">Kubio AI Builder</h4>
+                    <p class="appendix-desc">I developed and implemented key features to enhance the user experience of this AI-powered WordPress builder, ensuring a modern and intuitive interface. My role involved resolving complex bugs and optimizing performance across multiple major plugin releases. Collaborating within an Agile environment, I worked closely with designers and developers to deliver a high-quality, scalable product.</p>
+                    <img src="images/kubio-ai-builder.png" alt="Kubio AI Builder" class="appendix-img">
+                </div>
+
+                <!-- WordPress Themes -->
+                <div class="appendix-item new-page">
+                    <h4 class="appendix-title">WordPress Themes</h4>
+                    <div class="tag-cloud">
+                        <span># PHP</span>
+                        <span># Javascript</span>
+                        <span># SCSS</span>
+                        <span># Jenkins</span>
+                    </div>
+                    <p class="appendix-desc">Developed multiple modern, responsive WordPress themes tailored for different industries. Responsibilities included custom Gutenberg block development, mobile optimization, and adherence to WordPress and WCAG standards.</p>
+                    <img src="images/kubio-themes.png" alt="WordPress Themes Showcase" class="appendix-img">
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrei-Lucian Șestac | Fullstack Developer CV</title>
-    <meta name="description" content="Professional CV of Andrei-Lucian Șestac - Fullstack Developer with experience in React, Node.js, PHP, and WordPress.">
+    <title>Andrei-Lucian Șestac | Full-Stack Developer CV</title>
+    <meta name="description" content="Professional CV of Andrei-Lucian Șestac - Full-Stack Developer with experience in React, Node.js, PHP, and WordPress.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -35,12 +35,10 @@
 
         .cv-container {
             display: flex;
-            max-width: 1000px;
-            margin: 40px auto;
+            max-width: 1400px;
+            margin: 0 auto;
             background: var(--primary-bg);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
             min-height: 100vh;
-            border-radius: 8px;
             overflow: hidden;
         }
 
@@ -214,7 +212,7 @@
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 10px;
+            margin-bottom: 0px;
         }
 
         .exp-role {
@@ -229,7 +227,7 @@
         }
 
         .exp-company {
-            font-weight: 600;
+            font-weight: 500;
             color: var(--text-secondary);
             margin-bottom: 10px;
         }
@@ -289,16 +287,21 @@
         }
 
         .appendix-wrapper {
-            max-width: 1000px;
-            margin: 0 auto 40px auto;
+            max-width: 1200px;
+            margin: 0 auto 0 auto;
             background: var(--primary-bg);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-            border-radius: 8px;
             overflow: hidden;
-            padding: 40px 60px;
         }
 
-        @media (max-width: 850px) {
+        .new-page {
+            /* Modern standard */
+            break-before: page;
+            
+            /* Legacy fallback for older browsers/printers */
+            page-break-before: always;
+        }
+
+        @media (max-width: 600px) {
             .cv-container {
                 flex-direction: column;
                 margin: 0;
@@ -400,7 +403,13 @@
                 <p style="font-size: 0.9rem; color: #ccc; line-height: 1.5;">Ability to interact and effectively communicate with people from diverse backgrounds; very friendly and a good listener.</p>
             </div>
 
-            <div class="sidebar-block">
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+
+            <div class="sidebar-block" style="margin-top: 20px;">
                 <h3 class="sidebar-title">Job-related Skills</h3>
                 <ul class="skill-list" style="font-size: 0.9rem; color: #ccc;">
                     <li>• Ability to Learn & Adapt Quickly</li>
@@ -417,15 +426,17 @@
         <main class="main-content">
             <header class="header-banner">
                 <h1>Andrei-Lucian Șestac</h1>
-                <h2>Fullstack Developer</h2>
+                <h2>Full-Stack Developer</h2>
             </header>
 
             <div class="content-padding">
                 <section class="section">
                     <h3 class="section-title">Summary</h3>
-                    <p>Hi, I’m a Full-stack Developer with a strong focus on building high-performance, user-friendly web applications and WordPress products. I currently work at Extend Themes, where I contribute to the development of plugins and themes, including the Kubio AI Builder and multiple themes listed in the top 50 of the WordPress repository.</p>
-                    <p style="margin-top: 10px;">My work includes implementing new features, fixing bugs, building custom UI components, and delivering responsive, accessible web experiences. I enjoy working on both the front-end and back-end, and I’m always eager to learn new technologies and improve my skills.</p>
-                    <p style="margin-top: 10px;">Outside of work, I enjoy playing football, which keeps me active and helps build team spirit—values I also carry into my work. I love spending time outdoors, whether it’s hiking, biking, or just taking a walk to clear my mind and recharge. I also enjoy playing social games with friends, which helps me stay connected and think creatively.</p>
+                       <p>Hi, I am a Full-Stack Developer with more than 5 years of experience engineering advanced WordPress products, page-builder ecosystems and SaaS platforms.</p>
+                        <p style="margin-top: 10px;">Recently, I architected and built Meniola.ro, a complex Digital Menu SaaS. Working closely with product and design teams, I translated market-fit strategies into a scalable, real-time system using Next.js, TypeScript, and Supabase. My work covered the full application life cycle: implementing complete Stripe subscription models, building advanced multi-location inventory dashboards, creating custom QR generators, and optimizing client-facing catalogs as PWAs. I also engineered a decoupled infrastructure, using Next.js rewrites to serve an external WordPress marketing site seamlessly on the main domain.</p>
+                        <p style="margin-top: 10px;">Prior to this, I spent 5 years at Extend Studio developing top-tier themes and plugins. I engineered core components for the Kubio AI Builder, built dynamic full-stack interfaces like the Espresso AI interactive billing engine, and developed multiple commercial themes ranked in the top 50 of the WordPress repository. This role focused on custom Gutenberg block development, AWS/Jenkins CI/CD automation, performance optimization, and strict WCAG accessibility compliance.</p>
+                        <p style="margin-top: 10px;">Outside of engineering, I play football, which reinforces the collaboration and team dynamics I bring to production environments. I also stay active outdoors hiking or biking, and enjoy social games with friends to keep my creative thinking sharp.</p>
+
                 </section>
 
                 <section class="section">
@@ -433,11 +444,41 @@
                     
                     <div class="experience-item">
                         <div class="exp-header">
-                            <span class="exp-role">Fullstack Developer</span>
-                            <span class="exp-date">Jun 2021 – Present</span>
+                            <span class="exp-role">Lead Full-Stack Developer</span>
+                            <span class="exp-date">Apr 2026 - Present</span>
                         </div>
-                        <div class="exp-company">Extend Themes</div>
-                        <p style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-secondary);">At Extend Themes, I work on the development and maintenance of advanced WordPress products, including themes, plugins and some internal tools. My work focuses on delivering clean, functional, and scalable code for both back-end and front-end components.</p>
+                        <div class="exp-company">
+                           at Meniola.ro
+                        </div>
+                        <p style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-secondary);">Developed a complex Digital Menu platform for restaurants, cafes, bars, local producers, and handmade creators, enabling menu digitization via QR codes. The project was executed in a collaborative workflow, transforming product strategy and design concepts into a robust and scalable technical solution.</p>
+                        
+                        <strong>Collaboration and Product Management</strong>
+                        <ul class="exp-details">
+                            <li>Worked closely with a Product Manager and a Designer to define the product roadmap, prioritizing features based on a market-fit audit and clearly defined business strategies.</li>
+                            <li>Translated design prototypes into reusable components using Tailwind CSS and Shadcn UI, ensuring a consistent and intuitive user experience (UX) across all application modules.</li>
+                            <li>Configured the project architecture so the homepage is served from an external WordPress instance, allowing the marketing team to manage content independently, while the SaaS application runs on the same main domain using Next.js rewrites.</li>
+                        </ul>
+
+                        <strong>Technical Responsibilities and Achievements</strong>
+                        <ul class="exp-details">
+                           <li>Development with Next.js (App Router), TypeScript, and Supabase for high-performance real-time data management.</li>
+                           <li>Implementation of the subscription and payment system via Stripe, including upgrade/downgrade logic and billing cycle management.</li>
+                           <li>Advanced control panel for managing locations, operating hours, legal data, and product stock with complex attributes and allergens compliant with current legislation.</li>
+                           <li>Development of a product catalog optimized as a Progressive Web App (PWA) and a customizable QR code generator for quick menu access.</li>
+                           <br>
+                           <li style="padding-top: 20px;">Integration of an automated system featuring over 15 email templates for transactions and onboarding, plus support for ordering directly via WhatsApp.</li>
+                        </ul>
+
+                        <span style="font-size: 13px; font-weight: 500;font-style: italic;">* Under continuous development, new features will be implemented gradually.</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="exp-header">
+                            <span class="exp-role">Full-Stack Developer</span>
+                            <span class="exp-date">Jun 2021 – May 2026</span>
+                        </div>
+                        <div class="exp-company">at Extend Studio</div>
+                        <p style="font-size: 0.95rem; margin-bottom: 10px; color: var(--text-secondary);">At Extend Studio, I work on the development and maintenance of advanced WordPress products, including themes, plugins and some internal tools. My work focuses on delivering clean, functional, and scalable code for both back-end and front-end components.</p>
                         <ul class="exp-details">
                             <li><strong>WordPress Ecosystem:</strong> Developed and maintained complex themes and plugins, delivering scalable and performant code.</li>
                             <li><strong>Kubio AI Builder:</strong> Implemented new features for this AI-powered builder, optimized performance, and resolved bugs in an Agile workflow.</li>
@@ -452,7 +493,7 @@
                             <span class="exp-role">Software Developer</span>
                             <span class="exp-date">Nov 2018 – Jun 2021</span>
                         </div>
-                        <div class="exp-company">EXPLEO, Iași</div>
+                        <div class="exp-company">at EXPLEO, Iași</div>
                         <ul class="exp-details">
                             <li><strong>Model Based Development (18 months):</strong> Development using Matlab/Simulink, CANalyzer, and Synergy for automotive lighting and wiping systems (front and back). Responsible for bug analysis, resolution, and feature implementation.</li>
                             <li><strong>Embedded Software Engineer (2 months):</strong> C development on Linux systems (Eclipse IDE) for automotive comfort systems. Created and tested server-client applications on Raspberry PI 3 to simulate Ethernet communication for driver and passenger seat adjustments.</li>
@@ -478,8 +519,12 @@
                     <h3 class="section-title">Key Projects</h3>
                     <div class="projects-grid">
                         <div class="project-card">
+                            <div class="project-title">Leonidas - Ciocolaterie Online</div>
+                            <p class="project-desc">Custom WooCommerce development and UI optimization for a premium chocolate retailer.</p>
+                        </div>
+                        <div class="project-card">
                             <div class="project-title">Oferta Curentă</div>
-                            <p class="project-desc">Fullstack discount aggregator app built with Next.js and Supabase.</p>
+                            <p class="project-desc">Full-Stack discount aggregator app built with Next.js and Supabase.</p>
                         </div>
                         <div class="project-card">
                             <div class="project-title">Receipt Scanner Xtra</div>
@@ -489,26 +534,24 @@
                             <div class="project-title">Admin Dashboard</div>
                             <p class="project-desc">Internal AI tool for flyer management using Gemini AI.</p>
                         </div>
+                        
+                        <div class="project-card" style="margin-top: 30px;">
+                            <div class="project-title">Digital Horeca</div>
+                            <p class="project-desc">Complete web design & digital menu solutions for restaurants.</p>
+                        </div>
+                        <div class="project-card" style="margin-top: 30px;">
+                            <div class="project-title">mihaelafretz.de</div>
+                            <p class="project-desc">Professional medical website for a family doctor in Germany.</p>
+                        </div>
                         <div class="project-card">
                             <div class="project-title">Kubio AI Builder</div>
                             <p class="project-desc">AI-powered WordPress site builder with advanced UI features.</p>
                         </div>
                         <div class="project-card">
-                            <div class="project-title">Digital Horeca</div>
-                            <p class="project-desc">Complete web design & digital menu solutions for restaurants.</p>
-                        </div>
-                        <div class="project-card">
-                            <div class="project-title">mihaelafretz.de</div>
-                            <p class="project-desc">Professional medical website for a family doctor in Germany.</p>
-                        </div>
-                        <div class="project-card">
                             <div class="project-title">Espresso AI</div>
                             <p class="project-desc">Dynamic pricing and billing system for AI products.</p>
                         </div>
-                        <div class="project-card">
-                            <div class="project-title">Bachelor Project</div>
-                            <p class="project-desc">Automated documentation generator for manufacturing simulation.</p>
-                        </div>
+                        
                     </div>
                     <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 15px; font-style: italic;">Detailed information and screenshots for each project are available in the <a href="#appendix" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Project Appendix</a> below.</p>
                 </section>
@@ -566,7 +609,7 @@
                             </div>
                         </div>
                     </div>
-                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 20px; font-style: italic;">Related tools & technologies</p>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 20px; font-style: italic;">+ Related tools & technologies</p>
                 </section>
 
                 <section class="section" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
@@ -578,11 +621,51 @@
     </div>
 
     <!-- Appendix: Detailed Projects -->
-    <div class="appendix-wrapper">
-        <section class="section" id="appendix" style="background: #fafafa; padding: 40px; border-radius: 8px; border: 1px solid #eee;">
+    <div class="appendix-wrapper" style="display: block;">
+        <section class="section new-page" id="appendix" style="background: #fafafa; padding: 40px; margin: 0; border: 1px solid #eee;">
             <h3 class="section-title" style="color: #333; border-bottom: 2px solid var(--accent-color);">Project Appendix</h3>
             
             <div class="appendix-item" style="margin-bottom: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Meniola.ro</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># Next.js</span>
+                    <span># Typescript</span>
+                    <span># Supabase</span>
+                    <span># PWA</span>
+                    <span># TailwindCSS</span>
+                    <span># Shadcn UI</span>
+                    <span># Stripe</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">
+                    This is an active project and can be accessed at <a href="https://meniola.ro?utm_source=cv-portfolio" target="_blank" rel="noopener noreferrer">meniola.ro</a>.
+                </p>
+
+                <img src="images/meniola.png" alt="Meniola.ro" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+
+            </div>
+
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
+                <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Leonidas - CiocolaterieOnline.ro</h4>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
+                    <span># WordPress</span>
+                    <span># WooCommerce</span>
+                    <span># PHP</span>
+                    <span># JavaScript</span>
+                    <span># ERPIntegration</span>
+                    <span># UIUX</span>
+                </div>
+                <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">I was responsible for the technical enhancement and maintenance of the Leonidas Romania e-commerce platform. My role focused on developing custom <strong>WooCommerce</strong> features, optimizing high-conversion checkout flows, and managing large-scale seasonal campaigns.</p>
+                <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
+                    <li><strong>Campaign Management:</strong> Developed a reusable <strong>Black Friday landing page</strong> system with pre-access functionality and custom promotional labeling.</li>
+                    <li><strong>Checkout Optimization:</strong> Implemented a multi-step authentication wizard and login redirects from the cart to streamline the user journey.</li>
+                    <li><strong>Custom Development:</strong> Built a "Recently Viewed Products" history and an extended delivery date picker with specialized logic for high-traffic periods.</li>
+                    <li><strong>Integrations & APIs:</strong> Integrated the <strong>ANAF API</strong> for VAT verification and resolved critical payment gateway validation issues.</li>
+                    <li><strong>Systems Maintenance:</strong> Managed ERP data synchronization and coordinated staging-to-production deployments for stable live performance.</li>
+                </ul>
+                <img src="images/leonidas.png" alt="Leonidas Ciocolaterie Online" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
+            </div>
+
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Oferta Curentă - Market Discount Aggregator</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># NextJs</span>
@@ -597,14 +680,14 @@
                 </div>
                 <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 15px;">Oferta Curentă is a fullstack web application that aggregates supermarket flyers, extracting and organizing individual product deals into a searchable, real-time interface. Built with <strong>Next.js</strong> and <strong>Supabase</strong>, the platform handles authentication, complex data filtering, and real-time shopping list updates.</p>
                 <ul style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; margin-left: 20px;">
-                    <li><strong>Fullstack Development:</strong> End-to-end implementation using modern frameworks and real-time backend services.</li>
+                    <li><strong>Full-Stack Development:</strong> End-to-end implementation using modern frameworks and real-time backend services.</li>
                     <li><strong>Infrastructure:</strong> Self-hosted on a managed VPS with custom deployment pipelines and domain management.</li>
                     <li><strong>User Experience:</strong> Features interactive flyers, product sorting by discount rate, and personalized shopping lists.</li>
                 </ul>
                 <img src="images/oferta-curenta.png" alt="Oferta Curentă Web App" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Mobile App for Expense Tracking (Receipt Scanner Xtra)</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># ReactNative</span>
@@ -621,7 +704,7 @@
                 <img src="images/receipt-tracker-xtra.png" alt="Receipt Scanner Xtra Mobile App" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Admin Panel for Flyer & Product Management</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># Gemini AI</span>
@@ -640,7 +723,7 @@
                 <img src="images/dashboard-oferta-curenta.png" alt="Admin Dashboard" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Digital Horeca - Restaurant Web Solutions</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># WordPress</span>
@@ -659,7 +742,7 @@
                 <img src="images/digital-horeca.png" alt="Digital Horeca Landing Page" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">Website for a Family Doctor (mihaelafretz.de)</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># WordPress</span>
@@ -672,13 +755,13 @@
                 <img src="images/mihaela-fretz.png" alt="Family Doctor Website" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 15px; font-weight: 700;">Kubio AI Builder</h4>
                 <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">I developed and implemented key features to enhance the user experience of this AI-powered WordPress builder, ensuring a modern and intuitive interface. My role involved resolving complex bugs and optimizing performance across multiple major plugin releases. Collaborating within an Agile environment, I worked closely with designers and developers to deliver a high-quality, scalable product.</p>
                 <img src="images/kubio-ai-builder.png" alt="Kubio AI Builder" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" style="margin-bottom: 50px;">
+            <div class="appendix-item new-page" style="margin-bottom: 50px; margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 5px; font-weight: 700;">WordPress Themes</h4>
                 <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; font-size: 0.85rem; color: #555;">
                     <span># PHP</span>
@@ -690,12 +773,11 @@
                 <img src="images/kubio-themes.png" alt="WordPress Themes Showcase" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
 
-            <div class="appendix-item" >
+            <div class="appendix-item new-page" style="margin-top: 50px;">
                 <h4 style="font-size: 1.3rem; color: #000; margin-bottom: 15px; font-weight: 700;">Espresso AI - Pricing Component</h4>
                 <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">Designed and built the dynamic pricing slider for Espresso AI. This component allows users to interactively explore pricing tiers based on their specific needs, integrating complex logic for monthly vs. annual billing cycles with real-time visual updates.</p>
                 <img src="images/espresso-ai.png" alt="Espresso AI Pricing Component" style="width: 100%; height: auto; display: block; border-radius: 4px; border: 1px solid #eee;">
             </div>
-
 
         </section>
     </div>

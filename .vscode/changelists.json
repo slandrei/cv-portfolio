@@ -1,0 +1,40 @@
+{
+  "changelists": [
+    {
+      "name": "Default",
+      "files": [
+        "index.html",
+        "avatar.jpeg",
+        "images/dashboard-oferta-curenta.png",
+        "images/digital-horeca.png",
+        "images/espresso-ai.png",
+        "images/kubio-ai-builder.png",
+        "images/kubio-themes.png",
+        "images/leonidas.png",
+        "images/mihaela-fretz.png",
+        "images/oferta-curenta.png",
+        "images/receipt-tracker-xtra.png",
+        ".vscode/changelists.json",
+        "images/meniola.png",
+        "index-simple.html",
+        "siteleads.md",
+        "meniola-spec.md",
+        "siteleads-portfolio.md",
+        "\"index-simple-one-column copy.html\"",
+        "index-simple-one-column.html",
+        "meniu.md",
+        "docs/ALSestac_CV_apr2021.pdf",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_1.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_2.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_3.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_4.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_5.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_6.jpg",
+        "docs/ALSestac_CV_apr2021/ALSestac_CV_apr2021_7.jpg",
+        "docs/new-format.png",
+        "docs/old-cv-info.md"
+      ]
+    }
+  ],
+  "active": "Default"
+}
