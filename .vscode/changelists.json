@@ -4,11 +4,8 @@
       "name": "Default",
       "files": [
         ".vscode/changelists.json",
-        "abc.txt",
-        "variants/software-engineer.html",
-        "\"variants/Fullstack Developer.html\"",
-        "scrisoare-de-intentie.txt",
-        "variants/Ai-engineer.html"
+        "variants/programator-europass.html",
+        "variants/programator.html"
       ]
     }
   ],

@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae (Model Comun European) | Andrei-Lucian Șestac — Expert Securitate Cibernetică</title>
+    <meta name="description" content="Curriculum vitae, model comun european - Andrei-Lucian Șestac, Expert dezvoltare, implementare și administrare infrastructuri securitate cibernetică, grad ASISTENT.">
+    <style>
+        /* ==========================================================================
+           Curriculum Vitae - Model Comun European (Europass)
+           2-column label-left / content-right layout, A4 print-ready
+           ========================================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --europass-blue: #0e4d92;
+            --text-primary: #111827;
+            --text-secondary: #374151;
+            --text-muted: #4b5563;
+            --border-color: #cbd5e1;
+            --bg-subtle: #f8fafc;
+        }
+
+        body {
+            font-family: Arial, Helvetica, Calibri, sans-serif;
+            font-size: 10pt;
+            line-height: 1.5;
+            color: var(--text-primary);
+            background-color: #f3f4f6;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 24px auto;
+            background: #ffffff;
+            padding: 44px 48px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Top Europass Title Banner */
+        .europass-banner {
+            display: grid;
+            grid-template-columns: 28% 1fr;
+            gap: 20px;
+            align-items: end;
+            padding-bottom: 16px;
+            margin-bottom: 18px;
+            border-bottom: 2px solid var(--europass-blue);
+        }
+
+        .europass-badge {
+            text-align: right;
+            font-size: 9pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--europass-blue);
+            line-height: 1.3;
+        }
+
+        .europass-doc-title {
+            font-size: 20pt;
+            font-weight: bold;
+            color: var(--europass-blue);
+            line-height: 1.15;
+        }
+
+        .europass-doc-subtitle {
+            font-size: 10pt;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* 2-Column Europass Row */
+        .europass-row {
+            display: grid;
+            grid-template-columns: 28% 1fr;
+            gap: 20px;
+            margin-bottom: 10px;
+            align-items: start;
+        }
+
+        .europass-label {
+            text-align: right;
+            font-size: 9.5pt;
+            color: var(--text-muted);
+            padding-right: 14px;
+            border-right: 1.5px solid var(--border-color);
+            min-height: 100%;
+        }
+
+        .europass-label strong {
+            color: var(--text-primary);
+        }
+
+        .europass-value {
+            font-size: 10pt;
+            color: var(--text-primary);
+        }
+
+        .europass-value a {
+            color: var(--europass-blue);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Section Header Row */
+        .section-block {
+            margin-top: 18px;
+            margin-bottom: 14px;
+        }
+
+        .section-header-row {
+            display: grid;
+            grid-template-columns: 28% 1fr;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 10px;
+            /* page-break-after: avoid;
+            break-after: avoid; */
+        }
+
+        .section-header-left {
+            text-align: right;
+            padding-right: 14px;
+            font-size: 11pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            color: var(--europass-blue);
+        }
+
+        .section-header-line {
+            height: 1.5px;
+            background-color: var(--europass-blue);
+        }
+
+        /* Personal Info with Photo */
+        .personal-info-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .personal-details-rows {
+            flex: 1;
+        }
+
+        .personal-name {
+            font-size: 13pt;
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .header-avatar {
+            width: 112px;
+            height: 112px;
+            border-radius: 6px;
+            object-fit: cover;
+            border: 1.5px solid var(--border-color);
+            flex-shrink: 0;
+            background-color: var(--bg-subtle);
+        }
+
+        /* Entry Block (Experience / Education) */
+        .entry-block {
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px dashed #e2e8f0;
+            /* page-break-inside: avoid;
+            break-inside: avoid; */
+        }
+
+        .entry-block:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .entry-role-title {
+            font-weight: bold;
+            color: var(--europass-blue);
+            font-size: 10.5pt;
+        }
+
+        .entry-org-name {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .entry-lead {
+            margin-bottom: 6px;
+            color: var(--text-secondary);
+        }
+
+        .entry-subheading {
+            font-weight: bold;
+            color: var(--text-primary);
+            margin-top: 6px;
+            margin-bottom: 3px;
+            display: block;
+            font-size: 9.5pt;
+        }
+
+        .entry-list {
+            margin-left: 18px;
+            margin-bottom: 6px;
+        }
+
+        .entry-list li {
+            margin-bottom: 3px;
+        }
+
+        .entry-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-note {
+            font-size: 9pt;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        /* Summary Paragraphs */
+        .summary-text p {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        .summary-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* CEFR Language Self-Assessment Table */
+        .cefr-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 4px;
+            margin-bottom: 6px;
+            font-size: 9pt;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .cefr-table th,
+        .cefr-table td {
+            border: 1px solid var(--border-color);
+            padding: 5px 6px;
+            text-align: center;
+        }
+
+        .cefr-table th {
+            background-color: var(--bg-subtle);
+            color: var(--europass-blue);
+            font-weight: bold;
+        }
+
+        .cefr-table .cefr-subhead th {
+            font-size: 8.5pt;
+            color: var(--text-secondary);
+            font-weight: normal;
+        }
+
+        .cefr-table .cefr-lang-name {
+            text-align: left;
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .cefr-footnote {
+            font-size: 8.2pt;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Technical / Digital Skills */
+        .skills-group {
+            margin-bottom: 6px;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-label {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        /* Projects */
+        .project-item {
+            margin-bottom: 10px;
+            /* page-break-inside: avoid;
+            break-inside: avoid; */
+        }
+
+        .project-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .project-tech {
+            font-style: italic;
+            color: var(--text-muted);
+            font-size: 9.2pt;
+        }
+
+        .project-desc {
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+
+        /* Print Optimization */
+        @page {
+            size: A4 portrait;
+            margin: 12mm 14mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                color: #000000;
+                font-size: 9.2pt;
+                line-height: 1.38;
+            }
+
+            .cv-container {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            .europass-banner {
+                padding-bottom: 10px;
+                margin-bottom: 12px;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .europass-doc-title {
+                font-size: 17pt;
+            }
+
+            .europass-row,
+            .section-header-row,
+            .europass-banner {
+                grid-template-columns: 27% 1fr;
+                gap: 14px;
+            }
+
+            .europass-row {
+                margin-bottom: 6px;
+            }
+
+            .europass-label {
+                font-size: 8.8pt;
+                padding-right: 10px;
+            }
+
+            .europass-value {
+                font-size: 9.2pt;
+            }
+
+            .header-avatar {
+                width: 90px;
+                height: 90px;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .section-block {
+                margin-top: 12px;
+                margin-bottom: 10px;
+            }
+
+            .section-header-row {
+                margin-bottom: 8px;
+            }
+
+            .section-header-left {
+                font-size: 10pt;
+                padding-right: 10px;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .section-header-line {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .entry-block {
+                margin-bottom: 10px;
+                padding-bottom: 8px;
+            }
+
+            .summary-text p {
+                text-align: left;
+                margin-bottom: 5px;
+            }
+
+            .cefr-table th {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+
+        <!-- Europass Top Banner -->
+        <header class="europass-banner">
+            <div class="europass-badge">
+                Model Comun<br>European
+            </div>
+            <div>
+                <h1 class="europass-doc-title">Curriculum vitae</h1>
+                <div class="europass-doc-subtitle">Format European Standard</div>
+            </div>
+        </header>
+
+        <!-- Informații personale -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Informații personale</div>
+                <div class="section-header-line"></div>
+            </div>
+
+            <div class="personal-info-wrapper">
+                <div class="personal-details-rows">
+                    <div class="europass-row">
+                        <div class="europass-label"><strong>Nume / Prenume</strong></div>
+                        <div class="europass-value personal-name">Șestac Andrei-Lucian</div>
+                    </div>
+                    <div class="europass-row">
+                        <div class="europass-label">Adresă</div>
+                        <div class="europass-value">Iași, România</div>
+                    </div>
+                    <div class="europass-row">
+                        <div class="europass-label">Telefon</div>
+                        <div class="europass-value">(+40) 744 227 980</div>
+                    </div>
+                    <div class="europass-row">
+                        <div class="europass-label">E-mail</div>
+                        <div class="europass-value"><a href="mailto:alsestac826@gmail.com">alsestac826@gmail.com</a></div>
+                    </div>
+                    <div class="europass-row">
+                        <div class="europass-label">Portofoliu / Site web </div>
+                        <div class="europass-value">
+                            <a href="https://sestac.eu" target="_blank" rel="noopener noreferrer">https://sestac.eu</a>, 
+                            <a href="https://apprins.com" target="_blank" rel="noopener noreferrer">https://apprins.com</a>
+                        </div>
+                    </div>
+                    <div class="europass-row">
+                        <div class="europass-label">Naționalitate</div>
+                        <div class="europass-value">Română</div>
+                    </div>
+                </div>
+                <img src="../avatar.jpeg" alt="Fotografie Andrei-Lucian Șestac" class="header-avatar" width="112" height="112">
+            </div>
+        </section>
+
+        <!-- Locul de muncă vizat -->
+        <section class="section-block">
+            <div class="europass-row">
+                <div class="europass-label"><strong>Locul de muncă vizat / Domeniul ocupațional</strong></div>
+                <div class="europass-value"><span class="entry-role-title">Expert dezvoltare, implementare și administrare infrastructuri securitate cibernetică, grad ASISTENT</span></div>
+            </div>
+        </section>
+
+        <!-- Profil profesional (Summary) -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Profil profesional</div>
+                <div class="section-header-line"></div>
+            </div>
+            <div class="europass-row">
+                <div class="europass-label">Rezumat</div>
+                <div class="europass-value summary-text">
+                    <p>Sunt programator cu peste 5 ani de experiență în dezvoltarea de produse WordPress avansate, ecosisteme de tip page-builder și platforme SaaS.</p>
+                    <p>Recent, am proiectat și construit Meniola.ro, o platformă SaaS complexă pentru meniuri digitale. Lucrând îndeaproape cu echipele de produs și design, am transpus strategiile de market-fit într-un sistem scalabil în timp real folosind Next.js, TypeScript și Supabase. Munca mea a acoperit întregul ciclu de viață al aplicației: implementarea completă a modelelor de abonamente Stripe, construirea unor panouri avansate de gestiune a stocurilor multi-locație, crearea unor generatoare personalizate de coduri QR și optimizarea cataloagelor destinate clienților ca aplicații PWA. De asemenea, am proiectat o infrastructură decuplată, folosind Next.js rewrites pentru a servi fără întreruperi un site extern de marketing WordPress pe domeniul principal.</p>
+                    <p>Anterior, am petrecut 5 ani la Extend Themes dezvoltând teme și pluginuri de top. Am proiectat componente de bază pentru Kubio AI Builder, am construit interfețe dinamice full-stack pentru facturare și prețuri și am dezvoltat mai multe teme comerciale clasate în top 50 al repository-ului WordPress. Acest rol s-a concentrat pe dezvoltarea de blocuri Gutenberg personalizate, automatizarea CI/CD cu AWS/Jenkins, optimizarea performanței și respectarea strictă a standardelor de accesibilitate WCAG.</p>
+                    <p>În afara ingineriei software, joc fotbal, ceea ce consolidează colaborarea și dinamica de echipă pe care le aduc în mediile de producție. De asemenea, rămân activ în aer liber prin drumeții și mă bucur de jocuri sociale cu prietenii pentru a-mi menține gândirea creativă ascuțită.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiență profesională -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Experiență profesională</div>
+                <div class="section-header-line"></div>
+            </div>
+
+            <!-- Meniola.ro -->
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>Apr 2026 – Prezent</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Funcția sau postul ocupat</div>
+                    <div class="europass-value"><span class="entry-role-title">Programator</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Activități și responsabilități principale</div>
+                    <div class="europass-value">
+                        <p class="entry-lead">Dezvoltarea unei platforme complexe de meniuri digitale pentru restaurante, cafenele, baruri, producători locali și creatori handmade, facilitând digitalizarea meniurilor prin coduri QR.</p>
+                        <span class="entry-subheading">Colaborare și Management de Produs</span>
+                        <ul class="entry-list">
+                            <li>Colaborare strânsă cu Product Managerul și Designerul pentru definirea roadmap-ului și prioritizarea funcționalităților pe baza unui audit de market-fit.</li>
+                            <li>Transpunerea prototipurilor de design în componente reutilizabile cu Tailwind CSS și Shadcn UI, asigurând o experiență UX coerentă.</li>
+                            <li>Configurarea arhitecturii astfel încât pagina principală să fie servită dintr-o instanță WordPress externă, în timp ce aplicația SaaS rulează pe același domeniu prin Next.js rewrites.</li>
+                        </ul>
+                        <span class="entry-subheading">Responsabilități Tehnice și Realizări</span>
+                        <ul class="entry-list">
+                            <li>Dezvoltare cu Next.js (App Router), TypeScript și Supabase pentru gestionarea datelor în timp real.</li>
+                            <li>Implementarea sistemului de abonamente și plăți prin Stripe (upgrade/downgrade și cicluri de facturare).</li>
+                            <li>Panou de control avansat pentru locații, program, date legale și stocuri cu atribute complexe și alergeni conform legislației.</li>
+                            <li>Catalog optimizat ca Progressive Web App (PWA) și generator personalizabil de coduri QR.</li>
+                            <li>Sistem automatizat cu peste 15 șabloane de e-mail tranzacționale/onboarding și suport pentru comenzi directe prin WhatsApp.</li>
+                        </ul>
+                        <p class="entry-note">* Proiect aflat în dezvoltare continuă, cu funcționalități noi adăugate treptat.</p>
+                    </div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și adresa angajatorului</div>
+                    <div class="europass-value"><span class="entry-org-name">Meniola.ro</span> — Iași, România</div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Tipul activității sau sectorul de activitate</div>
+                    <div class="europass-value">Tehnologia Informației / SaaS (HoReCa Digital)</div>
+                </div>
+            </div>
+
+            <!-- Extend Themes -->
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>Iun 2021 – Mai 2026</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Funcția sau postul ocupat</div>
+                    <div class="europass-value"><span class="entry-role-title">Programator</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Activități și responsabilități principale</div>
+                    <div class="europass-value">
+                        <p class="entry-lead">Dezvoltarea și mentenanța produselor WordPress avansate (teme, pluginuri și instrumente interne), cu accent pe cod curat, funcțional și scalabil pentru front-end și back-end.</p>
+                        <ul class="entry-list">
+                            <li><strong>Ecosistemul WordPress:</strong> Dezvoltarea și mentenanța unor teme și pluginuri complexe, livrând cod scalabil și performant.</li>
+                            <li><strong>Kubio AI Builder:</strong> Implementarea de funcționalități noi pentru builder-ul bazat pe AI, optimizare de performanță și remedierea erorilor în flux Agile.</li>
+                            <li><strong>Teme WordPress:</strong> Crearea unor teme moderne responsive (Kubio, Silverstorm, Vertice, Dazel) cu accent pe blocuri Gutenberg personalizate, optimizare mobilă și standarde WCAG.</li>
+                            <li><strong>Infrastructură și unelte:</strong> Utilizarea AWS S3, Jenkins, Git și Linux pentru procese CI/CD și deployment eficient.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și adresa angajatorului</div>
+                    <div class="europass-value"><span class="entry-org-name">Extend Themes</span> — Iași, România</div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Tipul activității sau sectorul de activitate</div>
+                    <div class="europass-value">Dezvoltare Software / Produse Web &amp; WordPress</div>
+                </div>
+            </div>
+
+            <!-- EXPLEO -->
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>Nov 2018 – Iun 2021</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Funcția sau postul ocupat</div>
+                    <div class="europass-value"><span class="entry-role-title">Inginer de sistem in informatica</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Activități și responsabilități principale</div>
+                    <div class="europass-value">
+                        <p class="entry-lead">Livrarea de soluții software embedded pentru industria auto, modelare de sisteme și cadre automate de verificare pentru sisteme de iluminat, ștergătoare și confort.</p>
+                        <ul class="entry-list">
+                            <li><strong>Model-Based Development (18 luni):</strong> Dezvoltare în Matlab/Simulink, CANalyzer și Synergy pentru sisteme auto de iluminat și ștergătoare; analiză și remediere bug-uri, implementare funcționalități.</li>
+                            <li><strong>Embedded Software Engineer (2 luni):</strong> Dezvoltare C pe sisteme Linux (Eclipse IDE) pentru sisteme de confort; aplicații client-server pe Raspberry Pi 3 pentru simularea comunicației Ethernet.</li>
+                            <li><strong>Software Tester (10 luni):</strong> Crearea și rularea cazurilor de test MIL (Model-in-the-Loop) pentru diverse sisteme auto.</li>
+                            <li><strong>Mentorat:</strong> Instruirea noilor colegi în Model-Based Development (MBD), testare MIL și debugging.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și adresa angajatorului</div>
+                    <div class="europass-value"><span class="entry-org-name">EXPLEO</span> — Iași, România</div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Tipul activității sau sectorul de activitate</div>
+                    <div class="europass-value">Inginerie Software Automotive / Sisteme Embedded</div>
+                </div>
+            </div>
+
+            <!-- CENIT -->
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>Nov 2017 – Iul 2018</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Funcția sau postul ocupat</div>
+                    <div class="europass-value"><span class="entry-role-title">Internship C++ &amp; Proiect de Licență</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Activități și responsabilități principale</div>
+                    <div class="europass-value">
+                        <ul class="entry-list">
+                            <li><strong>Proiect de licență:</strong> Realizarea unei aplicații software pentru generarea automată a documentației tehnice pentru celulele de producție simulate în platforma Cenit FastSuite Edition 2.</li>
+                            <li><strong>Dezvoltare C++:</strong> Instruire intensivă în C++ și rezolvarea de sarcini în dezvoltarea platformei de simulare industrială Cenit FastSuite Edition 2.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și adresa angajatorului</div>
+                    <div class="europass-value"><span class="entry-org-name">CENIT</span> — Iași, România</div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Tipul activității sau sectorul de activitate</div>
+                    <div class="europass-value">Software Industrial / Simulare CAD-CAM</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educație și formare -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Educație și formare</div>
+                <div class="section-header-line"></div>
+            </div>
+
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>2014 – 2018</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Calificarea / diploma obținută</div>
+                    <div class="europass-value"><span class="entry-role-title">Diplomă de Licență — Automatică și Informatică Aplicată</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și tipul instituției de învățământ</div>
+                    <div class="europass-value"><span class="entry-org-name">Universitatea Tehnică „Gheorghe Asachi” din Iași</span> — Iași, România</div>
+                </div>
+            </div>
+
+            <div class="entry-block">
+                <div class="europass-row">
+                    <div class="europass-label">Perioada</div>
+                    <div class="europass-value"><strong>2010 – 2014</strong></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Calificarea / diploma obținută</div>
+                    <div class="europass-value"><span class="entry-role-title">Diplomă de Bacalaureat</span></div>
+                </div>
+                <div class="europass-row">
+                    <div class="europass-label">Numele și tipul instituției de învățământ</div>
+                    <div class="europass-value"><span class="entry-org-name">Colegiul Național „Dragoș Vodă”</span> — Câmpulung Moldovenesc, România</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competențe personale -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Competențe personale</div>
+                <div class="section-header-line"></div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Limba(i) maternă(e)</div>
+                <div class="europass-value"><strong>Română</strong></div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Limbi străine cunoscute</div>
+                <div class="europass-value">
+                    <table class="cefr-table" aria-label="Autoevaluare limbi străine CEFR">
+                        <thead>
+                            <tr>
+                                <th rowspan="2">Limba</th>
+                                <th colspan="2">Înțelegere</th>
+                                <th colspan="2">Vorbire</th>
+                                <th rowspan="2">Scriere</th>
+                            </tr>
+                            <tr class="cefr-subhead">
+                                <th>Ascultare</th>
+                                <th>Citire</th>
+                                <th>Participare la conversație</th>
+                                <th>Discurs oral</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="cefr-lang-name">Engleză</td>
+                                <td>B2</td>
+                                <td>B2</td>
+                                <td>B2</td>
+                                <td>B2</td>
+                                <td>B2</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="cefr-footnote">(*) Nivelul Cadrului European Comun de Referință pentru Limbi Străine (B2 — Utilizator independent).</div>
+                </div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Competențe de comunicare</div>
+                <div class="europass-value">
+                    <ul class="entry-list">
+                        <li><strong>Colaborare și comunicare:</strong> Lucru excelent în echipă, comunicare cross-funcțională, ascultare activă și colaborare Agile cu Product Manageri, designeri UX/UI și ingineri back-end.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Competențe organizaționale / manageriale</div>
+                <div class="europass-value">
+                    <ul class="entry-list">
+                        <li><strong>Leadership și mentorat:</strong> Instruirea și integrarea noilor colegi; mentorat pentru dezvoltatori juniori în Model-Based Development (MBD), standarde de calitate a codului și strategii de debugging.</li>
+                        <li><strong>Execuție și gândire critică:</strong> Învățare rapidă, gândire critică, rezolvare de probleme, adaptabilitate și abordare analitică pentru arhitecturi complexe și profilare de performanță.</li>
+                        <li><strong>Productivitate:</strong> Gestionarea eficientă a timpului, organizare riguroasă și concentrare susținută.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Competențe digitale și tehnice</div>
+                <div class="europass-value">
+                    <div class="skills-group">
+                        <span class="skills-label">Infrastructură, Sisteme &amp; Securitate:</span>
+                        <span>Linux, Nginx, Docker, AWS (S3), Vercel, Autentificare &amp; Autorizare (OAuth/JWT), Webhooks, CI/CD (Jenkins, GitHub Actions), Git/GitHub, arhitecturi client-server (Ethernet / REST).</span>
+                    </div>
+                    <div class="skills-group">
+                        <span class="skills-label">Backend &amp; API-uri:</span>
+                        <span>Node.js, PHP, RESTful APIs, GraphQL, Integrare Stripe, Autentificare (OAuth/JWT), Webhooks.</span>
+                    </div>
+                    <div class="skills-group">
+                        <span class="skills-label">Baze de date &amp; State:</span>
+                        <span>PostgreSQL, Supabase, MongoDB, Prisma ORM, SQL, Redux Toolkit, React Context.</span>
+                    </div>
+                    <div class="skills-group">
+                        <span class="skills-label">Dezvoltare Frontend &amp; Web:</span>
+                        <span>React.js, Next.js (App Router, Server Components), JavaScript (ES6+), Tailwind CSS, Shadcn UI, HTML5, CSS3/SCSS, PWAs.</span>
+                    </div>
+                    <div class="skills-group">
+                        <span class="skills-label">Arhitectură &amp; Practici:</span>
+                        <span>Integrare API AI (LLMs/Gemini), OCR, System Design, Agile / Scrum.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Informații suplimentare (Proiecte relevante) -->
+        <section class="section-block">
+            <div class="section-header-row">
+                <div class="section-header-left">Informații suplimentare</div>
+                <div class="section-header-line"></div>
+            </div>
+
+            <div class="europass-row">
+                <div class="europass-label">Proiecte relevante</div>
+                <div class="europass-value">
+                    <div class="project-item">
+                        <span class="project-title">Meniola.ro</span> —
+                        <span class="project-tech">Next.js (App Router), TypeScript, Supabase (PostgreSQL), Tailwind CSS, Stripe, PWA</span>
+                        <div class="project-desc">Aplicație SaaS în producție pentru meniuri digitale de restaurant, comenzi online prin WhatsApp, gestionare stocuri în timp real, generare coduri QR și abonamente multi-tier prin Stripe.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Leonidas Romania (Ciocolaterie Online)</span> —
+                        <span class="project-tech">WordPress, WooCommerce, PHP, JavaScript, ANAF REST API</span>
+                        <div class="project-desc">Funcționalități e-commerce personalizate pentru retail premium: integrare automată API ANAF pentru verificarea TVA, fluxuri custom de checkout multi-step și sincronizare ERP.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Oferta Curentă</span> —
+                        <span class="project-tech">Next.js, Supabase, Tailwind CSS, AWS S3, Linux VPS</span>
+                        <div class="project-desc">Agregator full-stack de oferte promoționale din supermarketuri care indexează și clasifică cataloagele într-o interfață de căutare în timp real cu sincronizarea listei de cumpărături.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Admin Dashboard with AI Vision</span> —
+                        <span class="project-tech">Google Gemini AI, Next.js, Supabase, AWS S3, Tailwind CSS</span>
+                        <div class="project-desc">Panou intern de operațiuni care integrează Google Gemini AI pentru parsarea pliantelor promoționale, extrăgând structurat denumirile produselor, prețurile și perioadele de reducere.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Receipt Scanner Xtra</span> —
+                        <span class="project-tech">React Native, Expo, WatermelonDB, Optical Character Recognition (OCR)</span>
+                        <div class="project-desc">Aplicație mobilă cross-platform offline-first pentru urmărirea cheltuielilor, utilizând sincronizare locală și algoritmi OCR pentru digitalizarea bonurilor fiscale.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Digital Horeca</span> —
+                        <span class="project-tech">WordPress, Custom Gutenberg Blocks, SEO</span>
+                        <div class="project-desc">Agenție digitală pentru domeniul HoReCa oferind implementări web la cheie, sisteme de meniuri digitale contactless și arhitecturi de găzduire administrată.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Cabinet Medical Dr. Mihaela Fretz</span> —
+                        <span class="project-tech">WordPress, SEO, Google Analytics, Configurare Domeniu &amp; Hosting</span>
+                        <div class="project-desc">Prezență web completă pentru un cabinet medical din Germania, incluzând administrare domeniu, configurare server, indexare SEO și integrare Google Analytics.</div>
+                    </div>
+
+                    <div class="project-item">
+                        <span class="project-title">Kubio AI Builder &amp; WordPress Themes</span> —
+                        <span class="project-tech">React.js, PHP, SCSS, Gutenberg API, Jenkins, AWS</span>
+                        <div class="project-desc">Module front-end și back-end de bază pentru generarea de site-uri cu ajutorul AI și teme comerciale cu peste 100.000 de instalări active la nivel global.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="europass-row" style="margin-top: 10px;">
+                <div class="europass-label">Referințe</div>
+                <div class="europass-value"><em>Disponibile la cerere prin email.</em></div>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
+
