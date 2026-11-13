@@ -1,0 +1,11 @@
+Catre echipa de recrutare E.ON,
+
+Va scriu pentru a aplica la pozitia de AI Engineer pentru locatia Iasi.
+
+In ultimii 5 ani, in calitate de Full-Stack Software Engineer in cadrul ExtendStudio si prin proiecte personale, am contribuit la crearea de pluginuri si teme Wordpress, dar am si creat aplicatii web independente. Un exemplu relevant este Meniola.ro, un sistem SaaS unde am implementat fluxuri complexe de date in timp real, arhitectura bazata pe React si Supabase, si integrari de plati recurente. Aceasta expertiza tehnica imi permite sa acopar fluent zona de frontend a rolului si sa livrez prototipuri, interfete si API-uri RESTful.
+
+Mai mult, am experienta practica in integrarea modelelor LLM (ChatGPT, Gemini) pentru a adauga functionalitati inteligente in aplicatii, precum OCR, extragere automata de date si automatizari, dar si in lucrul cu functionalitati AI in ecosistemul WordPress (Kubio, SiteLeads). Inteleg principiile de conectare a unui backend la modele AI, ceea ce imi ofera o baza solida pentru a face tranzitia catre arhitecturile RAG si sistemele agentice pe care le dezvoltati.
+
+Desi ecosistemul meu principal de pana acum a fost centrat pe TypeScript, Javascript si PHP, experienta mea in arhitecturi client-server, proiectarea schemelor de baze de date si infrastructura (Docker, VPS, Git) imi ofera un avantaj real in tranzitia catre ecosistemul Python si tehnologiile Azure.Mi-ar face placere sa contribui la dezvoltarea solutiilor AI si astept cu interes o discutie in care sa ne cunoastem.
+
+Toate cele bune,

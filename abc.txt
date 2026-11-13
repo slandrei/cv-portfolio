@@ -1,150 +1,80 @@
 Andrei-Lucian Șestac
-FULL-STACK DEVELOPER
-alsestac826@gmail.com (+40) 744 227 980 Iași, Romania
-SUMMARY
-Hi, I am a Lead Full-Stack Developer with more than 5 years of experience engineering advanced
-WordPress products, page-builder ecosystems and SaaS platforms.
-Recently, I architected and built Meniola.ro, a complex Digital Menu SaaS. Working closely with
-product and design teams, I translated market-fit strategies into a scalable, real-time system using
-Next.js, TypeScript, and Supabase. My work covered the full application life cycle: implementing
-complete Stripe subscription models, building advanced multi-location inventory dashboards,
-creating custom QR generators, and optimizing client-facing catalogs as PWAs. I also engineered a
-decoupled infrastructure, using Next.js rewrites to serve an external WordPress marketing site
-seamlessly on the main domain.
-Prior to this, I spent 5 years at Extend Studio developing top-tier themes and plugins. I engineered
-core components for the Kubio AI Builder, built dynamic full-stack interfaces like the Espresso AI
-interactive billing engine, and developed multiple commercial themes ranked in the top 50 of the
-WordPress repository. This role focused on custom Gutenberg block development, AWS/Jenkins
-CI/CD automation, performance optimization, and strict WCAG accessibility compliance.
-Outside of engineering, I play football, which reinforces the collaboration and team dynamics I
-bring to production environments. I also stay active outdoors hiking or biking, and enjoy social
-games with friends to keep my creative thinking sharp.
-CAPABILITIES
-DEVELOPMENT
-React NextJs React Native Expo
-REST API / GraphQL TypeScript
-JavaScript WordPress WooCommerce
-PHP Node.js Progressive Web Apps
-Artificial Intelligence
-TOOLS & CLOUD
-Git Docker Jenkins AWS VPS
-CI/CD Linux MacOS Windows
-STYLING
-CSS SCSS TailwindCSS
-Shadcn UI
-OTHER TECHNOLOGIES
-SQL PostgreSQL MongoDB
-Supabase Prisma Stripe Neon
-WatermelonDB
-WORK EXPERIENCE
-Lead Full-Stack Developer Apr 2026 - Present
-at Meniola.ro
-Developed a complex Digital Menu platform for restaurants, cafes, bars, local producers, and
-handmade creators, enabling menu digitization via QR codes. The project was executed in a
-collaborative workflow, transforming product strategy and design concepts into a robust and scalable
-technical solution.
-Collaboration and Product Management
-Worked closely with a Product Manager and a Designer to define the product roadmap, prioritizing
-features based on a market-fit audit and clearly defined business strategies.
-Translated design prototypes into reusable components using Tailwind CSS and Shadcn UI, ensuring
-a consistent and intuitive user experience (UX) across all application modules.
-Configured the project architecture so the homepage is served from an external WordPress instance,
-allowing the marketing team to manage content independently, while the SaaS application runs on
-the same main domain using Next.js rewrites.
-Technical Responsibilities and Achievements
-Development with Next.js (App Router), TypeScript, and Supabase for high-performance real-time
-data management.
-Implementation of the subscription and payment system via Stripe, including upgrade/downgrade
-logic and billing cycle management.
-Advanced control panel for managing locations, operating hours, legal data, and product stock with
-complex attributes and allergens compliant with current legislation.
-Development of a product catalog optimized as a Progressive Web App (PWA) and a customizable
-QR code generator for quick menu access.
-Integration of an automated system featuring over 15 email templates for transactions and
-onboarding, plus support for ordering directly via WhatsApp.
-* Under continuous development, new features will be implemented gradually.
-Full-Stack Developer Jun 2021 – May 2026
-at Extend Studio
-At Extend Studio, I work on the development and maintenance of advanced WordPress products,
-including themes, plugins and some internal tools. My work focuses on delivering clean, functional,
-and scalable code for both back-end and front-end components.
-WordPress Ecosystem: Developed and maintained complex themes and plugins, delivering scalable
-and performant code.
-Kubio AI Builder: Implemented new features for this AI-powered builder, optimized performance, and
-resolved bugs in an Agile workflow.
-Espresso AI: Built a dynamic pricing slider and a responsive interactive interface for monthly/yearly
-billing options.
-WordPress Themes: Created modern responsive themes (Kubio, Silverstorm, Vertice, Dazel) with a
-focus on custom Gutenberg blocks, mobile optimization, and WCAG standards.
-Infrastructure & Tools: Utilized AWS S3, Jenkins, Git, and Linux for efficient CI/CD processes and
-deployment.
-Software Developer Nov 2018 – Jun 2021
-at EXPLEO, Iași
-Model Based Development (18 months): Development using Matlab/Simulink, CANalyzer, and
-Synergy for automotive lighting and wiping systems (front and back). Responsible for bug analysis,
-resolution, and feature implementation.
-Embedded Software Engineer (2 months): C development on Linux systems (Eclipse IDE) for
-automotive comfort systems. Created and tested server-client applications on Raspberry PI 3 to
-simulate Ethernet communication for driver and passenger seat adjustments.
-Software Tester (10 months): Developed and executed MIL (Model-in-the-Loop) test cases for
-various automotive systems.
-Mentoring: Responsible for training newcomers in Model-Based Development (MBD), MIL testing,
-and bug fixing.
-Internship C++ & Bachelor Project Nov 2017 – Jul 2018
-at CENIT, Iași
-Bachelor Project: Created a software application to automatically generate technical documentation
-for production cells shaped and simulated on the Cenit FastSuite Edition 2 platform.
-C++ Development: Intensive training in C++ programming language and task resolution within the
-development of the Cenit FastSuite Edition 2 manufacturing simulation platform.
-KEY PROJECTS
-Meniola.ro
-A complex Digital Menu platform for
-restaurants, cafes, bars, local producers, and
-handmade creators, enabling menu digitization
-via QR codes.
-Leonidas - Ciocolaterie Online
-Custom WooCommerce development and UI
-optimization for a premium chocolate retailer.
-Oferta Curentă
-Full-Stack discount aggregator app built with
-Next.js and Supabase.
-Receipt Scanner Xtra
-Mobile expense tracker with OCR and offline
-database.
-Admin Dashboard
-Internal AI tool for flyer management using
-Gemini AI.
-Digital Horeca
-Complete web design & digital menu solutions
-for restaurants.
-mihaelafretz.de
-Professional medical website for a family doctor
-in Germany.
-Kubio AI Builder
-AI-powered WordPress site builder with
-advanced UI features.
-EDUCATION
-2014 – 2018
-Bachelor's Degree in Automatic Control
-and Applied Informatics
-"Gheorghe Asachi" Technical University of Iași
-2010 – 2014
-High School Graduation Diploma
-"Dragoș Vodă" National College
-LANGUAGES & COMPETENCIES
-LANGUAGES
-Romanian Native
-English B2 - Independent
-ORGANISATIONAL & INTERPERSONAL
-References available upon request.
-Leadership & Mentoring: Responsible for
-training & onboarding newcomers.
-•
-Collaboration: Excellent teamwork, crossfunctional communication & good listener.
-•
-Execution: Fast learner, critical thinking,
-problem-solving, and adaptability.
-•
-Productivity: Time management, physical
-organization, and work-life balance.
-•
+Andrei-Lucian Șestac
+Lead Full-Stack Developer
+Email: alsestac826@gmail.com
+|
+Phone: (+40) 744 227 980
+|
+Location: Iași, Romania
+|
+Portfolio: meniola.ro
+Summary
+Lead Full-Stack Developer with over 5 years of commercial experience architecting, developing, and maintaining production-grade Software as a Service (SaaS) platforms, complex web applications, and extensive WordPress page-builder ecosystems. Proven track record transforming product requirements and design systems into high-performance, real-time architectures using React, Next.js, TypeScript, Node.js, and Supabase. Strong background in system architecture, automated Continuous Integration and Continuous Deployment (CI/CD) pipelines, RESTful Application Programming Interface (API) design, payment gateway integrations, and strict Web Content Accessibility Guidelines (WCAG) compliance.
+
+Skills
+Frontend Development: React.js, Next.js (App Router, Server Components, SSR/SSG), TypeScript, JavaScript (ES6+), Progressive Web Apps (PWA), HTML5, CSS3, SCSS, Tailwind CSS, Shadcn UI, Responsive Web Design (RWD), Web Content Accessibility Guidelines (WCAG).
+Backend & APIs: Node.js, PHP, WordPress (Custom Themes, Custom Gutenberg Blocks, Plugins), WooCommerce, Representational State Transfer (REST) APIs, GraphQL, Stripe Payment Gateway Integration, Authentication & Authorization.
+Databases & State Management: Supabase (PostgreSQL, Realtime, Row Level Security), SQL, MongoDB, Prisma Object-Relational Mapping (ORM), WatermelonDB, Redux, React Context API.
+DevOps, Cloud & Infrastructure: Git, GitHub, Docker, Jenkins CI/CD, Amazon Web Services (AWS S3), Virtual Private Server (VPS) Management, Linux System Administration, Nginx, Vercel.
+Specialized & Engineering Methodologies: Artificial Intelligence (AI) API Integration (Google Gemini AI), Optical Character Recognition (OCR), Model-Based Development (MBD), Model-in-the-Loop (MIL) Testing, MATLAB / Simulink, CANalyzer, C++, Agile / Scrum.
+Experience
+Meniola.ro | Lead Full-Stack Developer | April 2026 – Present (Iași, Romania)
+Architected and engineered a comprehensive multi-tenant Digital Menu Software as a Service (SaaS) platform for hospitality businesses, restaurants, cafes, and artisan producers, digitizing catalog management and client interactions via dynamic Quick Response (QR) codes.
+
+Key Contributions & Technical Achievements:
+Led end-to-end full-stack development using Next.js (App Router), TypeScript, and Supabase (PostgreSQL) with Realtime subscriptions and Row Level Security (RLS).
+Integrated Stripe subscription billing, handling automated recurring payments, webhooks, multi-tier pricing plans, invoices, and upgrade/downgrade logic.
+Constructed an administrative dashboard for multi-location venue management, scheduled operating hours, inventory tracking, item variations, and EU-compliant allergen declarations.
+Engineered customer-facing digital menus optimized as Progressive Web Apps (PWA) with client-side caching for offline resilience and custom vector QR code generation.
+Designed a hybrid architecture utilizing Next.js rewrites to serve an independent WordPress marketing site seamlessly on the primary domain while running the SaaS application core.
+Implemented an automated email notification system (15+ transactional templates) and direct-to-kitchen order transmission via WhatsApp Business API integration.
+Extend Studio | Full-Stack Developer | June 2021 – May 2026 (Iași, Romania)
+Engineered and maintained commercial WordPress products, high-traffic commercial themes, and visual site-building tools serving hundreds of thousands of active websites worldwide.
+
+Key Contributions & Technical Achievements:
+Kubio AI Builder: Implemented modular React-based interface components and custom Gutenberg blocks for an AI-powered visual website builder.
+Espresso AI: Developed an interactive pricing calculator and responsive billing user interface for subscription cycle management.
+Commercial WordPress Themes: Programmed high-ranking themes (Kubio, Silverstorm, Vertice, Dazel) adhering to strict WCAG accessibility, SEO, and Core Web Vitals standards.
+CI/CD & Cloud Infrastructure: Managed automated build pipelines and artifact distributions using Jenkins, Git, Linux, and Amazon Web Services (AWS S3).
+Cross-Functional Collaboration: Collaborated within Agile sprints alongside UX/UI designers, product managers, and QA engineers.
+EXPLEO | Software Developer | November 2018 – June 2021 (Iași, Romania)
+Delivered mission-critical embedded software solutions, system simulations, and automated testing frameworks for leading automotive manufacturers.
+
+Key Contributions & Technical Achievements:
+Model-Based Development (MBD): Designed, modeled, and debugged automotive body lighting and wiper control software using MATLAB / Simulink, CANalyzer, and Synergy.
+Embedded C Development: Programmed server-client communications in C on Linux / Eclipse IDE, simulating Ethernet protocols on Raspberry Pi 3 hardware for electronic seat adjustment systems.
+Software Verification & Testing: Wrote and executed automated Model-in-the-Loop (MIL) test suites to ensure defect-free software deliveries.
+Technical Mentoring: Onboarded and mentored junior software engineers in Model-Based Development, automotive standards, and defect analysis.
+CENIT | Software Developer Intern & Bachelor Thesis | November 2017 – July 2018 (Iași, Romania)
+Key Contributions & Technical Achievements:
+Bachelor Project: Developed a software application that automatically generated structured technical documentation for simulated robotic manufacturing cells on the Cenit FastSuite Edition 2 platform.
+C++ Engineering: Completed rigorous C++ training and implemented algorithmic extensions for simulation software modules.
+Projects
+Meniola.ro – Next.js (App Router), TypeScript, Supabase (PostgreSQL), Tailwind CSS, Stripe, PWA
+Production SaaS application for digital restaurant menus, online ordering via WhatsApp, real-time inventory management, custom QR code generation, and multi-tier Stripe subscription billing.
+Leonidas Romania (Ciocolaterie Online) – WordPress, WooCommerce, PHP, JavaScript, ANAF REST API
+Engineered custom e-commerce features for premium confectionery retail, including automated ANAF VAT verification API integration, custom multi-step checkout flows, and ERP synchronization.
+Oferta Curentă – Next.js, Supabase, Tailwind CSS, AWS S3, Linux VPS
+Full-stack supermarket promotional deals aggregator that indexes and categorizes catalog discounts into a real-time searchable interface with user shopping list synchronization.
+Admin Dashboard with AI Vision – Google Gemini AI, Next.js, Supabase, AWS S3, Tailwind CSS
+Internal operations dashboard integrating Google Gemini Artificial Intelligence (AI) to parse promotional catalog flyers, extracting structured product names, pricing, and discount periods.
+Receipt Scanner Xtra – React Native, Expo, WatermelonDB, Optical Character Recognition (OCR)
+Offline-first cross-platform mobile expense tracker utilizing local database synchronization and OCR algorithms to digitize physical receipts into categorized financial spending analytics.
+Digital Horeca – WordPress, Custom Gutenberg Blocks, Search Engine Optimization (SEO)
+Hospitality digital agency offering turn-key website implementations, contactless digital menu systems, and high-performance managed hosting architectures.
+Dr. Mihaela Fretz Medical Practice – WordPress, SEO, Google Analytics, Domain & Hosting Configuration
+Complete web presence for a medical practice in Germany, including domain management, server setup, search indexing, and Google Analytics integration.
+Kubio AI Builder & WordPress Themes – React.js, PHP, SCSS, Gutenberg API, Jenkins, AWS
+Core front-end and back-end modules for AI-powered website generation and multiple commercial themes with over 100,000 active installations worldwide.
+Education
+"Gheorghe Asachi" Technical University of Iași | Bachelor of Science (B.Sc.) in Automatic Control and Applied Informatics | 2014 – 2018 (Iași, Romania)
+Core coursework: Software Engineering, Data Structures and Algorithms, Object-Oriented Programming, Embedded Systems, Real-Time Operating Systems, Automatic Control Systems.
+
+"Dragoș Vodă" National College | High School Diploma (Mathematics and Computer Science) | 2010 – 2014 (Sighetu Marmației, Romania)
+Languages
+Romanian: Native proficiency
+English: B2 - Professional Working / Independent proficiency
+Additional Competencies
+Leadership & Mentoring: Experienced in onboarding and mentoring junior software developers in Model-Based Development, code quality standards, and debugging strategies.
+Cross-Functional Collaboration: Strong collaboration with product managers, UX/UI designers, and backend teams in Agile / Scrum sprints.
+Problem Solving & Critical Thinking: Analytical approach to complex system architecture, performance profiling, and algorithmic efficiency.
