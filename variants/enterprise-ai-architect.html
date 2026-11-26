@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrei-Lucian Șestac | Enterprise AI Architect CV</title>
+    <meta name="description" content="Andrei-Lucian Șestac - Enterprise AI Architect & Senior Software Engineer with 7+ years of experience in AI-assisted engineering, agentic workflows, prompt & context engineering, and scalable system architecture.">
+    <style>
+        /* ==========================================================================
+           ATS & AI-Readable CV Stylesheet
+           Rules: Single-column layout, standard web-safe fonts, no text boxes/tables,
+           no graphic progress bars or icons, clear standard section headings.
+           ========================================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, Calibri, sans-serif;
+            font-size: 10.5pt;
+            line-height: 1.55;
+            color: #111827;
+            background-color: #f3f4f6;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 1-Column Master Container */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 48px 52px;
+            /* box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); */
+        }
+
+        /* Header / Contact Section */
+        .cv-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 16px;
+            /* border-bottom: 2px solid #111827; */
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+        }
+
+        .header-avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #d1d5db;
+            flex-shrink: 0;
+            background-color: #f3f4f6;
+        }
+
+        .header-content {
+            width: 100%;
+            text-align: center;
+        }
+
+        .header-name {
+            font-size: 24pt;
+            font-weight: bold;
+            color: #111827;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            margin-bottom: 4px;
+        }
+
+        .header-title {
+            font-size: 13pt;
+            font-weight: bold;
+            color: #b45309;
+            margin-bottom: 12px;
+        }
+
+        .contact-info {
+            font-size: 10pt;
+            color: #374151;
+            line-height: 1.6;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-info a {
+            color: #111827;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .contact-separator {
+            margin: 0 6px;
+            color: #9ca3af;
+        }
+
+        /* Standard Section Hierarchy */
+        .section {
+            margin-bottom: 26px;
+        }
+
+        .section-title {
+            font-size: 13pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #111827;
+            border-bottom: 1.5px solid #111827;
+            padding-bottom: 4px;
+            margin-bottom: 14px;
+        }
+
+        /* Summary */
+        .summary-text p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .summary-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Skills (Single-Column Grouped Format) */
+        .skills-group {
+            margin-bottom: 10px;
+            line-height: 1.55;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-label {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        /* Experience & Standard Model: Company | Role | Date */
+        .entry-item {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .entry-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            font-size: 11pt;
+            margin-bottom: 6px;
+        }
+
+        .entry-company {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .entry-role {
+            font-weight: bold;
+            color: #b45309;
+        }
+
+        .entry-date {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .entry-location {
+            color: #6b7280;
+            font-size: 9.5pt;
+        }
+
+        .entry-lead {
+            margin-bottom: 8px;
+            color: #374151;
+        }
+
+        .entry-list {
+            margin-left: 20px;
+            margin-bottom: 8px;
+        }
+
+        .entry-list li {
+            margin-bottom: 4px;
+        }
+
+        .entry-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-subheading {
+            font-weight: bold;
+            margin-top: 8px;
+            margin-bottom: 4px;
+            color: #1f2937;
+            display: block;
+        }
+
+        /* Projects Section */
+        .project-item {
+            margin-bottom: 14px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .project-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-header {
+            font-size: 10.5pt;
+            margin-bottom: 3px;
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .project-tech {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .project-desc {
+            color: #374151;
+        }
+
+        /* Languages & Competencies */
+        .language-item {
+            margin-bottom: 6px;
+        }
+
+        .language-item:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Print Optimization */
+        @page {
+            size: A4 portrait;
+            margin: 12mm 14mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                color: #000000;
+                font-size: 9.5pt;
+                line-height: 1.38;
+            }
+
+            .cv-container {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            .cv-header {
+                padding-bottom: 12px;
+                margin-bottom: 14px;
+                gap: 8px;
+            }
+
+            .header-avatar {
+                width: 75px;
+                height: 75px;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .header-name {
+                font-size: 19pt;
+                margin-bottom: 2px;
+            }
+
+            .header-title {
+                font-size: 11pt;
+                margin-bottom: 6px;
+            }
+
+            .contact-info {
+                font-size: 9pt;
+                line-height: 1.4;
+            }
+
+            .section {
+                margin-bottom: 14px;
+            }
+
+            .section-title {
+                font-size: 11.5pt;
+                margin-bottom: 8px;
+                padding-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .summary-text p {
+                font-size: 9.5pt;
+                line-height: 1.4;
+                margin-bottom: 6px;
+                text-align: left;
+            }
+
+            .skills-group {
+                font-size: 9pt;
+                line-height: 1.38;
+                margin-bottom: 4px;
+            }
+
+            .entry-item {
+                margin-bottom: 12px;
+            }
+
+            .entry-header {
+                font-size: 10pt;
+                margin-bottom: 4px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .entry-lead {
+                font-size: 9.2pt;
+                line-height: 1.38;
+                margin-bottom: 6px;
+            }
+
+            .entry-subheading {
+                font-size: 9.2pt;
+                margin-top: 6px;
+                margin-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .entry-list {
+                margin-left: 18px;
+                margin-bottom: 6px;
+            }
+
+            .entry-list li {
+                font-size: 9pt;
+                line-height: 1.36;
+                margin-bottom: 3px;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .project-item {
+                margin-bottom: 8px;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .project-header {
+                font-size: 9.5pt;
+                margin-bottom: 2px;
+            }
+
+            .project-desc {
+                font-size: 8.8pt;
+                line-height: 1.35;
+            }
+
+            .language-item {
+                font-size: 9pt;
+                margin-bottom: 4px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header with Contact Info -->
+        <header class="cv-header">
+            <!-- <img src="../avatar.jpeg" alt="Andrei-Lucian Șestac" class="header-avatar" width="140" height="140"> -->
+            <div class="header-content">
+                <h1 class="header-name">Andrei-Lucian Șestac</h1>
+                <div class="header-title">Enterprise AI Architect</div>
+                <div class="contact-info">
+                    <span><strong>Email:</strong> <a href="mailto:alsestac826@gmail.com">alsestac826@gmail.com</a></span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Phone:</strong> (+40) 744 227 980</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Location:</strong> Iași, Romania</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Portfolio:</strong> <a href="https://sestac.eu" target="_blank" rel="noopener noreferrer">sestac.eu</a></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section class="section">
+            <h2 class="section-title">Summary</h2>
+            <div class="summary-text">
+                <p>Hi, I am a Full-Stack Developer with more than 5 years of experience engineering advanced WordPress products, page-builder ecosystems, and SaaS platforms. In my daily engineering workflow, I actively work with AI coding agents (primarily Antigravity IDE), using structured instructions and reusable workflows to turn product and business requirements into reliable, production-ready software.</p>
+                <p>Recently, I architected and built Meniola.ro, a complex Digital Menu SaaS. Working closely with product and design teams, I translated market-fit strategies into a scalable, real-time system using Next.js, TypeScript, and Supabase. My work covered the full application life cycle: implementing complete Stripe subscription models, building advanced multi-location inventory dashboards, creating custom QR generators, and optimizing client-facing catalogs as PWAs. I also engineered a decoupled infrastructure, using Next.js rewrites to serve an external WordPress marketing site seamlessly on the main domain, and built an internal AI Vision dashboard using Google Gemini AI to extract structured product data from promotional flyers.</p>
+                <p>Prior to this, I spent 5 years at Extend Studio developing top-tier themes and plugins. I engineered core components for the Kubio AI Builder, built dynamic full-stack billing and pricing interfaces, and developed multiple commercial themes ranked in the top 50 of the WordPress repository. This role focused on custom Gutenberg block development, AWS/Jenkins CI/CD automation, performance optimization, and strict WCAG accessibility compliance.</p>
+                <p>Outside of engineering, I play football, which reinforces the collaboration and team dynamics I bring to production environments. I also stay active outdoors hiking or biking, and enjoy social games with friends to keep my creative thinking sharp.</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-group">
+                <span class="skills-label">AI & Agentic Engineering:</span>
+                <span>AI Coding Agents (Antigravity IDE), Agentic Workflows, Prompt Engineering, Context Engineering, Structured Instruction Design, Tool Use & MCP Integrations, LLM API Integration (Google Gemini, LLMs), Non-Deterministic Output Validation & Iterative Testing.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Architecture & Practices:</span>
+                <span>System Design & SaaS Architecture, Software Engineering Principles, Design Patterns, Business Process Automation, Code Reviews & Mentoring, Stakeholder Collaboration, Agile / Scrum Methodologies.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Software Engineering & Backend:</span>
+                <span>TypeScript, Python, Node.js, JavaScript (ES6+), PHP, C / C++, RESTful APIs, GraphQL, Object-Oriented Programming (OOP), Design Patterns, Webhooks.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Databases, Cloud & DevOps:</span>
+                <span>PostgreSQL, Supabase, MongoDB, SQL, Prisma ORM, Docker, AWS (S3), Linux, CI/CD Pipelines (GitHub Actions, Jenkins), Git / GitHub.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Frontend & Product Delivery:</span>
+                <span>React.js, Next.js (App Router, Server Components), HTML5, CSS3/SCSS, Tailwind CSS, Shadcn UI, Agile / Scrum Methodologies.</span>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section">
+            <h2 class="section-title">Experience</h2>
+
+            <!-- Meniola.ro -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Meniola.ro</span> | 
+                    <span class="entry-role">Lead Full-Stack Developer</span> | 
+                    <span class="entry-date">Apr 2026 – Present</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Led architecture and end-to-end engineering for a Digital Menu SaaS platform, partnering directly with product and design stakeholders to translate complex business workflows into a reliable, scalable system.</p>
+                
+                <span class="entry-subheading">Stakeholder Alignment & Platform Architecture</span>
+                <ul class="entry-list">
+                    <li>Collaborated directly with Product Management and Design to analyze business requirements, reference materials, and market-fit constraints, owning platform-level technical decisions and build-vs-adopt trade-offs.</li>
+                    <li>Designed a decoupled architecture serving an external WordPress marketing site alongside the core SaaS platform on a unified domain via Next.js rewrites, separating marketing workflows from core engineering.</li>
+                    <li>Leveraged AI-assisted agentic workflows (Antigravity IDE) with structured project instructions and reusable patterns to accelerate implementation while maintaining strict architectural consistency.</li>
+                </ul>
+
+                <span class="entry-subheading">System Implementation & Process Automation</span>
+                <ul class="entry-list">
+                    <li>Architected PostgreSQL/Supabase schemas and real-time APIs managing multi-location inventory, operating hours, legal metadata, and legislation-compliant allergen rules.</li>
+                    <li>Automated subscription lifecycle workflows via Stripe webhooks (upgrades, downgrades, billing cycles) and built an automated transactional messaging pipeline supporting 15+ onboarding and operational templates plus WhatsApp ordering.</li>
+                    <li>Delivered reusable UI modules (Next.js App Router, TypeScript, Tailwind CSS, Shadcn UI), a Progressive Web App (PWA) catalog, and a customizable QR code generator.</li>
+                </ul>
+                <p style="font-size: 9pt; font-style: italic; color: #6b7280; margin-top: 6px;">* Under continuous development, new features will be implemented gradually.</p>
+            </div>
+
+            <!-- Extend Studio -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Extend Studio</span> | 
+                    <span class="entry-role">Full-Stack Developer</span> | 
+                    <span class="entry-date">Jun 2021 – May 2026</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Engineered core capabilities for AI-assisted website generation and commercial WordPress ecosystems, owning shared infrastructure, architectural standards, and production reliability across 100,000+ active installations.</p>
+                <ul class="entry-list">
+                    <li><strong>Kubio AI Builder:</strong> Designed and implemented core features for an AI-powered website builder, iterating on AI-driven generation workflows, optimizing runtime performance, and resolving complex production defects.</li>
+                    <li><strong>Shared Infrastructure & Standards:</strong> Built and maintained reusable component libraries, custom Gutenberg blocks, and dynamic billing/pricing systems with strict WCAG accessibility and code review standards.</li>
+                    <li><strong>Release Strategy & CI/CD:</strong> Managed automated build, packaging, and deployment pipelines using AWS S3, Jenkins, Docker, Git, and Linux.</li>
+                    <li><strong>Cross-Functional Delivery:</strong> Partnered with product and engineering teams in Agile workflows to deliver commercial themes (Kubio, Silverstorm, Vertice, Dazel) ranked in the top 50 of the WordPress repository.</li>
+                </ul>
+            </div>
+
+            <!-- EXPLEO -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">EXPLEO</span> | 
+                    <span class="entry-role">Software Developer</span> | 
+                    <span class="entry-date">Nov 2018 – Jun 2021</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Delivered automotive software architecture, system modeling, and automated verification frameworks, translating engineering specifications into validated, production-grade solutions.</p>
+                <ul class="entry-list">
+                    <li><strong>Technical Leadership & Mentoring:</strong> Trained and mentored newcomers in Model-Based Development (MBD), verification standards, and root-cause debugging, unblocking engineers on complex system issues.</li>
+                    <li><strong>Scenario-Based Evaluation (10 months):</strong> Designed and executed Model-in-the-Loop (MIL) test cases, realistic scenarios, and acceptance criteria to validate system behavior and reliability.</li>
+                    <li><strong>System Modeling (18 months):</strong> Engineered automotive lighting and wiping control models using Matlab/Simulink, CANalyzer, and Synergy, translating functional specifications into executable logic.</li>
+                    <li><strong>Embedded Linux & Networking (2 months):</strong> Built and tested C client-server applications on Linux (Eclipse IDE, Raspberry Pi 3) simulating Ethernet communication.</li>
+                </ul>
+            </div>
+
+            <!-- CENIT -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">CENIT</span> | 
+                    <span class="entry-role">Internship C++ & Bachelor Project</span> | 
+                    <span class="entry-date">Nov 2017 – Jul 2018</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <ul class="entry-list">
+                    <li><strong>Automated Documentation Pipeline (Bachelor Project):</strong> Designed and built an application to automatically extract simulation data and generate structured technical documentation for production cells on the Cenit FastSuite Edition 2 platform.</li>
+                    <li><strong>C++ Engineering:</strong> Intensive training in C++ and production task resolution within the Cenit FastSuite Edition 2 manufacturing simulation platform.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Key Projects -->
+        <section class="section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Admin Dashboard with AI Vision</span> – 
+                    <span class="project-tech">Google Gemini AI, Prompt Engineering, Next.js, Supabase (PostgreSQL), AWS S3</span>
+                </div>
+                <div class="project-desc">Internal business process automation tool integrating Google Gemini AI to parse unstructured promotional catalog flyers into structured product names, pricing, and validity periods—incorporating structured prompt design and output validation for non-deterministic AI responses.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Kubio AI Builder & WordPress Themes</span> – 
+                    <span class="project-tech">AI Generation Workflows, React.js, PHP, Gutenberg API, Jenkins, AWS S3</span>
+                </div>
+                <div class="project-desc">Core front-end and back-end modules for AI-powered website generation and reusable theme ecosystems with over 100,000 active installations worldwide.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Meniola.ro</span> – 
+                    <span class="project-tech">Next.js (App Router), TypeScript, Node.js, Supabase (PostgreSQL), Stripe, PWA</span>
+                </div>
+                <div class="project-desc">Production SaaS platform featuring relational multi-location inventory management, automated transactional workflows, custom QR code generation, and multi-tier Stripe subscription billing.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Receipt Scanner Xtra</span> – 
+                    <span class="project-tech">React Native, Expo, WatermelonDB, Optical Character Recognition (OCR)</span>
+                </div>
+                <div class="project-desc">Offline-first cross-platform mobile expense tracker combining local database synchronization and OCR extraction pipelines to convert physical receipts into structured financial analytics.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Oferta Curentă</span> – 
+                    <span class="project-tech">Next.js, Supabase (PostgreSQL), Tailwind CSS, AWS S3, Linux VPS</span>
+                </div>
+                <div class="project-desc">Full-stack promotional deals aggregator that indexes and categorizes catalog discounts into a real-time searchable interface with user shopping list synchronization.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Leonidas Romania (Ciocolaterie Online)</span> – 
+                    <span class="project-tech">WordPress, WooCommerce, PHP, JavaScript, ANAF REST API</span>
+                </div>
+                <div class="project-desc">Engineered custom e-commerce workflows for premium confectionery retail, including automated ANAF VAT verification REST API integration and custom multi-step checkout flows.</div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2 class="section-title">Education</h2>
+
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">"Gheorghe Asachi" Technical University of Iași</span> | 
+                    <span class="entry-role">Bachelor's Degree in Automatic Control and Applied Informatics</span> | 
+                    <span class="entry-date">2014 – 2018</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+            </div>
+
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">"Dragoș Vodă" National College</span> | 
+                    <span class="entry-role">High School Diploma</span> | 
+                    <span class="entry-date">2010 – 2014</span>
+                    <span class="entry-location">(Câmpulung Moldovenesc, Romania)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages & Competencies -->
+        <section class="section">
+            <h2 class="section-title">Languages & Competencies</h2>
+            <div class="language-item">
+                <strong>Romanian:</strong> Native proficiency
+            </div>
+            <div class="language-item">
+                <strong>English:</strong> B2 - Professional Working / Independent proficiency
+            </div>
+
+            <span class="entry-subheading" style="margin-top: 12px; margin-bottom: 8px;">Organisational & Interpersonal Competencies</span>
+            <ul class="entry-list">
+                <li><strong>Technical Leadership & Mentoring:</strong> Experienced in setting engineering standards, reviewing technical implementations, onboarding newcomers, and unblocking cross-functional teams.</li>
+                <li><strong>Stakeholder & Domain Collaboration:</strong> Skilled at translating ambiguous business processes, documentation, and stakeholder feedback into structured, executable technical designs.</li>
+                <li><strong>Analytical Thinking & Adaptability:</strong> Fast learner with a rigorous approach to evaluating non-deterministic AI outputs, system architecture trade-offs, and production reliability.</li>
+                <li><strong>Productivity & Work-Life Balance:</strong> Structured time management, clear documentation habits, and sustained focus in fast-paced environments.</li>
+            </ul>
+        </section>
+
+        <!-- References -->
+        <section class="section" style="border-top: 1px solid #e5e7eb; padding-top: 14px; font-size: 9.5pt; color: #6b7280; font-style: italic;">
+            References available upon request.
+        </section>
+    </div>
+</body>
+</html>
