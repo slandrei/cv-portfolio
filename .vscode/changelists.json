@@ -4,8 +4,22 @@
       "name": "Default",
       "files": [
         ".vscode/changelists.json",
-        "variants/programator-europass.html",
-        "variants/programator.html"
+        ".vscode/settings.json",
+        "abc.txt",
+        "ai-readable-cv.html",
+        "\"index-simple-one-column copy.html\"",
+        "index-simple-one-column.html",
+        "index-simple.html",
+        "index.html",
+        "variants/Ai-engineer.html",
+        "\"variants/Fullstack Developer.html\"",
+        "variants/data-engineer.html",
+        "variants/enterprise-ai-architect.html",
+        "variants/fullstack-heavensolutions.html",
+        "variants/original-FullstackDeveloper.html",
+        "variants/programator.html",
+        "variants/software-engineer.html",
+        "variants/software-engineer-2p.html"
       ]
     }
   ],

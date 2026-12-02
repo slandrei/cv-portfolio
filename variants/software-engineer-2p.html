@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Șestac | Software Engineer (Full-stack) CV</title>
+    <meta name="description" content="Andrei-Lucian Șestac - Software Engineer (Full-stack) specializing in React, Next.js, TypeScript, Node.js, PHP, and WordPress.">
+    <style>
+        /* ==========================================================================
+           ATS & AI-Readable 2-Page CV Stylesheet
+           Rules: Single-column layout, standard web-safe fonts, no text boxes/tables,
+           no graphic progress bars or icons, clear standard section headings.
+           ========================================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, Calibri, sans-serif;
+            font-size: 10pt;
+            line-height: 1.45;
+            color: #111827;
+            background-color: #f3f4f6;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 1-Column Master Container */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 36px 44px;
+        }
+
+        /* Header / Contact Section */
+        .cv-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+            padding-bottom: 14px;
+            margin-bottom: 16px;
+        }
+
+        .header-content {
+            width: 100%;
+            text-align: center;
+        }
+
+        .header-name {
+            font-size: 22pt;
+            font-weight: bold;
+            color: #111827;
+            letter-spacing: -0.5px;
+            line-height: 1.15;
+            margin-bottom: 3px;
+        }
+
+        .header-title {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #b45309;
+            margin-bottom: 8px;
+        }
+
+        .contact-info {
+            font-size: 9.5pt;
+            color: #374151;
+            line-height: 1.5;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-info a {
+            color: #111827;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .contact-separator {
+            margin: 0 6px;
+            color: #9ca3af;
+        }
+
+        /* Standard Section Hierarchy */
+        .section {
+            margin-bottom: 16px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 11.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: #111827;
+            border-bottom: 1.5px solid #111827;
+            padding-bottom: 3px;
+            margin-bottom: 9px;
+        }
+
+        /* Summary */
+        .summary-text p {
+            margin-bottom: 6px;
+            text-align: left;
+        }
+
+        .summary-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Skills (Single-Column Grouped Format) */
+        .skills-group {
+            margin-bottom: 5px;
+            line-height: 1.42;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-label {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        /* Experience & Standard Model: Company | Role | Date */
+        .entry-item {
+            margin-bottom: 12px;
+        }
+
+        .entry-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            font-size: 10.5pt;
+            margin-bottom: 3px;
+        }
+
+        .entry-company {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .entry-role {
+            font-weight: bold;
+            color: #b45309;
+        }
+
+        .entry-date {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .entry-location {
+            color: #6b7280;
+            font-size: 9pt;
+        }
+
+        .entry-lead {
+            margin-bottom: 4px;
+            color: #374151;
+        }
+
+        .entry-list {
+            margin-left: 18px;
+            margin-bottom: 4px;
+        }
+
+        .entry-list:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-list li {
+            margin-bottom: 2.5px;
+        }
+
+        .entry-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-subheading {
+            font-weight: bold;
+            margin-top: 6px;
+            margin-bottom: 3px;
+            color: #1f2937;
+            display: block;
+        }
+
+        /* Projects Section */
+        .project-item {
+            margin-bottom: 8px;
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .project-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .project-header {
+            font-size: 10pt;
+            margin-bottom: 1.5px;
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .project-tech {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .project-desc {
+            color: #374151;
+        }
+
+        /* Languages & Competencies */
+        .language-line {
+            margin-bottom: 6px;
+        }
+
+        /* Print Optimization (Balanced 2-Page A4 Target) */
+        @page {
+            size: A4 portrait;
+            margin: 12mm 14mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                color: #000000;
+                font-size: 9.5pt;
+                line-height: 1.38;
+            }
+
+            .cv-container {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            .cv-header {
+                padding-bottom: 10px;
+                margin-bottom: 14px;
+                gap: 6px;
+            }
+
+            .header-name {
+                font-size: 19pt;
+                margin-bottom: 2px;
+            }
+
+            .header-title {
+                font-size: 11pt;
+                margin-bottom: 5px;
+            }
+
+            .contact-info {
+                font-size: 9pt;
+                line-height: 1.4;
+            }
+
+            .section {
+                margin-bottom: 14px;
+            }
+
+            .section-title {
+                font-size: 11.2pt;
+                margin-bottom: 8px;
+                padding-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .summary-text p {
+                font-size: 9.5pt;
+                line-height: 1.4;
+                margin-bottom: 5px;
+            }
+
+            .skills-group {
+                font-size: 9.2pt;
+                line-height: 1.38;
+                margin-bottom: 4px;
+            }
+
+            .entry-item {
+                margin-bottom: 12px;
+            }
+
+            .entry-header {
+                font-size: 10pt;
+                margin-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .entry-location {
+                font-size: 8.8pt;
+            }
+
+            .entry-lead {
+                font-size: 9.3pt;
+                line-height: 1.36;
+                margin-bottom: 5px;
+            }
+
+            .entry-subheading {
+                font-size: 9.2pt;
+                margin-top: 5px;
+                margin-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .entry-list {
+                margin-left: 18px;
+                margin-bottom: 5px;
+            }
+
+            .entry-list li {
+                font-size: 9.2pt;
+                line-height: 1.35;
+                margin-bottom: 3px;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .project-item {
+                margin-bottom: 8px;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .project-header {
+                font-size: 9.6pt;
+                margin-bottom: 2px;
+            }
+
+            .project-desc {
+                font-size: 9pt;
+                line-height: 1.34;
+            }
+
+            .language-line {
+                font-size: 9.2pt;
+                margin-bottom: 6px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header with Contact Info -->
+        <header class="cv-header">
+            <div class="header-content">
+                <h1 class="header-name">Andrei-Lucian Șestac</h1>
+                <div class="header-title">Software Engineer (Full-stack)</div>
+                <div class="contact-info">
+                    <span><strong>Email:</strong> <a href="mailto:alsestac826@gmail.com">alsestac826@gmail.com</a></span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Phone:</strong> (+40) 744 227 980</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Location:</strong> Iași, Romania</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Portfolio:</strong> <a href="https://sestac.eu" target="_blank" rel="noopener noreferrer">sestac.eu</a></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section class="section">
+            <h2 class="section-title">Summary</h2>
+            <div class="summary-text">
+                <p>Full-Stack Software Engineer with 7+ years of software engineering experience, including 5+ years engineering advanced WordPress products, page-builder ecosystems, and production SaaS platforms.</p>
+                <p>Recently, I architected and built Meniola.ro, a complex Digital Menu SaaS. Working closely with product and design teams, I translated market-fit strategies into a scalable, real-time system using Next.js, TypeScript, and Supabase. My work covered the full application life cycle: implementing complete Stripe subscription models, building advanced multi-location inventory dashboards, creating custom QR generators, and optimizing client-facing catalogs as PWAs. I also engineered a decoupled infrastructure using Next.js rewrites to serve an external WordPress marketing site seamlessly on the main domain.</p>
+                <p>Prior to this, I spent 5 years at Extend Themes developing top-tier themes and plugins. I engineered core components for the Kubio AI Builder, built dynamic full-stack billing and pricing interfaces, and developed multiple commercial themes ranked in the top 50 of the WordPress repository (100,000+ active installs), focusing on custom Gutenberg blocks, AWS/Jenkins CI/CD automation, performance optimization, and strict WCAG accessibility compliance. Earlier, I spent nearly 3 years at EXPLEO delivering automotive embedded software, Model-Based Development, and automated MIL verification frameworks.</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-group">
+                <span class="skills-label">Frontend Development:</span>
+                <span>TypeScript, JavaScript (ES6+), React.js, Next.js (App Router, Server Components), Tailwind CSS, Shadcn UI, HTML5, CSS3/SCSS, PWAs.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Backend & APIs:</span>
+                <span>Node.js, PHP, RESTful APIs, GraphQL, Stripe Integration, Auth (OAuth/JWT), Webhooks.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Databases & State:</span>
+                <span>PostgreSQL, Supabase, MongoDB, Prisma ORM, SQL, Redux Toolkit, React Context.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">DevOps & Cloud:</span>
+                <span>Docker, Git/GitHub, CI/CD (Jenkins, GitHub Actions), AWS (S3), Linux, Nginx, Vercel.</span>
+            </div>
+            <div class="skills-group">
+                <span class="skills-label">Architecture & Practices:</span>
+                <span>AI API Integration (LLMs/Gemini), OCR, System Design, Agile / Scrum.</span>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section">
+            <h2 class="section-title">Experience</h2>
+
+            <!-- Meniola.ro -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Meniola.ro</span> |
+                    <span class="entry-role">Lead Full-Stack Developer</span> |
+                    <span class="entry-date">Apr 2026 – Present</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Architected and built a multi-tenant Digital Menu SaaS for hospitality businesses and local producers, collaborating with Product Management and Design from roadmap strategy to production launch.</p>
+                <ul class="entry-list">
+                    <li><strong>Full-Stack Architecture:</strong> Engineered real-time data workflows using Next.js (App Router), TypeScript, and Supabase (PostgreSQL), translating design prototypes into reusable Tailwind CSS and Shadcn UI components.</li>
+                    <li><strong>Decoupled Marketing & SaaS Routing:</strong> Configured Next.js rewrites to serve an external WordPress marketing homepage seamlessly under the main domain alongside the SaaS application.</li>
+                    <li><strong>Billing & Subscriptions:</strong> Implemented complete Stripe subscription billing, webhooks, and upgrade/downgrade lifecycle management.</li>
+                    <li><strong>Multi-Location Dashboard:</strong> Built an advanced admin panel for locations, operating hours, legal data, inventory stock, complex product attributes, and legislation-compliant allergens.</li>
+                    <li><strong>PWA, QR & Automation:</strong> Delivered an offline-capable Progressive Web App (PWA) catalog, customizable QR code generator, WhatsApp ordering, and 15+ automated transactional/onboarding email templates.</li>
+                </ul>
+            </div>
+
+            <!-- Extend Themes -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Extend Themes</span> |
+                    <span class="entry-role">Full-Stack Developer</span> |
+                    <span class="entry-date">Jun 2021 – May 2026</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Engineered commercial WordPress products, internal tools, and dynamic full-stack billing/pricing interfaces with scalable front-end and back-end architecture.</p>
+                <ul class="entry-list">
+                    <li><strong>Kubio AI Builder:</strong> Developed core front-end and back-end modules for AI-powered website generation, performance optimization, and Agile feature delivery.</li>
+                    <li><strong>WordPress Themes & Gutenberg:</strong> Built multiple commercial themes ranked in the WordPress repository top 50 (Kubio, Silverstorm, Vertice, Dazel; 100,000+ active installations) with custom Gutenberg blocks and strict WCAG accessibility compliance.</li>
+                    <li><strong>CI/CD & Infrastructure:</strong> Automated build and deployment pipelines using AWS S3, Jenkins, Git, and Linux environments.</li>
+                </ul>
+            </div>
+
+            <!-- EXPLEO -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">EXPLEO</span> |
+                    <span class="entry-role">Software Developer</span> |
+                    <span class="entry-date">Nov 2018 – Jun 2021</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <p class="entry-lead">Delivered automotive embedded software, system modeling, and automated verification frameworks for vehicle lighting, wiping, and comfort systems.</p>
+                <ul class="entry-list">
+                    <li><strong>Model-Based Development (18 months):</strong> Implemented features and resolved defects for front/rear lighting and wiping systems using Matlab/Simulink, CANalyzer, and Synergy.</li>
+                    <li><strong>Embedded C & MIL Testing (12 months):</strong> Built Linux C client-server Ethernet simulations on Raspberry Pi 3 for seat comfort systems (2 months) and executed Model-in-the-Loop (MIL) verification test suites (10 months).</li>
+                    <li><strong>Mentoring:</strong> Trained and onboarded junior engineers on Model-Based Development (MBD), MIL testing, and debugging workflows.</li>
+                </ul>
+            </div>
+
+            <!-- CENIT -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">CENIT</span> |
+                    <span class="entry-role">Internship C++ & Bachelor Project</span> |
+                    <span class="entry-date">Nov 2017 – Jul 2018</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+                <ul class="entry-list">
+                    <li><strong>C++ & Bachelor Project:</strong> Completed intensive C++ development tasks on the Cenit FastSuite Edition 2 simulation platform and built an application to auto-generate technical documentation for simulated production cells.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Key Projects -->
+        <section class="section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Leonidas Romania (Ciocolaterie Online)</span> –
+                    <span class="project-tech">WordPress, WooCommerce, PHP, JavaScript, ANAF REST API</span>
+                </div>
+                <div class="project-desc">Custom e-commerce features for premium confectionery retail, including automated ANAF VAT verification API integration, multi-step checkout flows, and ERP synchronization.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Digital Horeca</span> –
+                    <span class="project-tech">WordPress, Custom Gutenberg Blocks, Search Engine Optimization (SEO)</span>
+                </div>
+                <div class="project-desc">Hospitality digital agency platform delivering turn-key websites, contactless digital menu systems, and managed hosting architectures.</div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Dr. Mihaela Fretz Medical Practice</span> –
+                    <span class="project-tech">WordPress, SEO, Google Analytics, Domain & Hosting Configuration</span>
+                </div>
+                <div class="project-desc">End-to-end web presence for a medical practice in Germany, covering domain/server setup, search indexing, and Google Analytics integration.</div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">"Gheorghe Asachi" Technical University of Iași</span> |
+                    <span class="entry-role">Bachelor's Degree in Automatic Control and Applied Informatics</span> |
+                    <span class="entry-date">2014 – 2018</span>
+                    <span class="entry-location">(Iași, Romania)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages & Competencies -->
+        <section class="section">
+            <h2 class="section-title">Languages & Competencies</h2>
+            <div class="language-line">
+                <strong>Languages:</strong> Romanian (Native proficiency) | English (B2 – Professional Working / Independent proficiency)
+            </div>
+            <ul class="entry-list">
+                <li><strong>Leadership & Mentoring:</strong> Onboarding and mentoring junior engineers in MBD, code quality standards, and structured debugging.</li>
+                <li><strong>Cross-Functional Collaboration:</strong> Agile teamwork with Product Managers, UX/UI designers, and backend/frontend stakeholders.</li>
+                <li><strong>Analytical Execution:</strong> Fast learner focused on system architecture, performance profiling, and pragmatic problem-solving.</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>

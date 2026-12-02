@@ -28,7 +28,7 @@ Constructed an administrative dashboard for multi-location venue management, sch
 Engineered customer-facing digital menus optimized as Progressive Web Apps (PWA) with client-side caching for offline resilience and custom vector QR code generation.
 Designed a hybrid architecture utilizing Next.js rewrites to serve an independent WordPress marketing site seamlessly on the primary domain while running the SaaS application core.
 Implemented an automated email notification system (15+ transactional templates) and direct-to-kitchen order transmission via WhatsApp Business API integration.
-Extend Studio | Full-Stack Developer | June 2021 – May 2026 (Iași, Romania)
+Extend Themes | Full-Stack Developer | June 2021 – May 2026 (Iași, Romania)
 Engineered and maintained commercial WordPress products, high-traffic commercial themes, and visual site-building tools serving hundreds of thousands of active websites worldwide.
 
 Key Contributions & Technical Achievements:
