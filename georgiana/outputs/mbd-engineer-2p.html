@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Georgiana Şestac | Model Based Development Engineer CV</title>
+    <meta name="description" content="Georgiana Şestac - Model Based Development Engineer specializing in MATLAB/Simulink, TargetLink, C, TPT, ecu.test, Polarion, and CodeBeamer.">
+    <style>
+        /* ==========================================================================
+           ATS & AI-Readable 2-Page CV Stylesheet
+           Rules: Single-column layout, standard web-safe fonts, no text boxes/tables,
+           no graphic progress bars or icons, clear standard section headings.
+           ========================================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, Calibri, sans-serif;
+            font-size: 10pt;
+            line-height: 1.45;
+            color: #111827;
+            background-color: #f3f4f6;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 1-Column Master Container */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 36px 44px;
+        }
+
+        /* Header / Contact Section */
+        .cv-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+            padding-bottom: 14px;
+            margin-bottom: 16px;
+        }
+
+        .header-content {
+            width: 100%;
+            text-align: center;
+        }
+
+        .header-name {
+            font-size: 22pt;
+            font-weight: bold;
+            color: #111827;
+            letter-spacing: -0.5px;
+            line-height: 1.15;
+            margin-bottom: 3px;
+        }
+
+        .header-title {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #b45309;
+            margin-bottom: 8px;
+        }
+
+        .contact-info {
+            font-size: 9.5pt;
+            color: #374151;
+            line-height: 1.5;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-info a {
+            color: #111827;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .contact-separator {
+            margin: 0 6px;
+            color: #9ca3af;
+        }
+
+        /* Standard Section Hierarchy */
+        .section {
+            margin-bottom: 16px;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 11.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: #111827;
+            border-bottom: 1.5px solid #111827;
+            padding-bottom: 3px;
+            margin-bottom: 9px;
+        }
+
+        /* Summary */
+        .summary-text p {
+            margin-bottom: 6px;
+            text-align: left;
+        }
+
+        .summary-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Skills (Single-Column Grouped Format) */
+        .skills-group {
+            margin-bottom: 5px;
+            line-height: 1.42;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-label {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        /* Experience & Standard Model: Company | Role | Date */
+        .entry-item {
+            margin-bottom: 12px;
+        }
+
+        .entry-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-header {
+            font-size: 10.5pt;
+            margin-bottom: 3px;
+        }
+
+        .entry-company {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        .entry-role {
+            font-weight: bold;
+            color: #b45309;
+        }
+
+        .entry-date {
+            font-style: italic;
+            color: #4b5563;
+        }
+
+        .entry-location {
+            color: #6b7280;
+            font-size: 9pt;
+        }
+
+        .entry-lead {
+            margin-bottom: 4px;
+            color: #374151;
+        }
+
+        .entry-list {
+            margin-left: 18px;
+            margin-bottom: 4px;
+        }
+
+        .entry-list:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-list li {
+            margin-bottom: 2.5px;
+        }
+
+        .entry-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Languages & Competencies */
+        .language-line {
+            margin-bottom: 6px;
+        }
+
+        /* Print Optimization (Balanced 2-Page A4 Target) */
+        @page {
+            size: A4 portrait;
+            margin: 12mm 14mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                color: #000000;
+                font-size: 9.5pt;
+                line-height: 1.38;
+            }
+
+            .cv-container {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+
+            .cv-header {
+                padding-bottom: 10px;
+                margin-bottom: 14px;
+                gap: 6px;
+            }
+
+            .header-name {
+                font-size: 19pt;
+                margin-bottom: 2px;
+            }
+
+            .header-title {
+                font-size: 11pt;
+                margin-bottom: 5px;
+            }
+
+            .contact-info {
+                font-size: 9pt;
+                line-height: 1.4;
+            }
+
+            .section {
+                margin-bottom: 14px;
+            }
+
+            .section-title {
+                font-size: 11.2pt;
+                margin-bottom: 8px;
+                padding-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .summary-text p {
+                font-size: 9.5pt;
+                line-height: 1.4;
+                margin-bottom: 5px;
+            }
+
+            .skills-group {
+                font-size: 9.2pt;
+                line-height: 1.38;
+                margin-bottom: 4px;
+            }
+
+            .entry-item {
+                margin-bottom: 12px;
+            }
+
+            .entry-header {
+                font-size: 10pt;
+                margin-bottom: 3px;
+                page-break-after: avoid;
+                break-after: avoid;
+            }
+
+            .entry-location {
+                font-size: 8.8pt;
+            }
+
+            .entry-lead {
+                font-size: 9.3pt;
+                line-height: 1.36;
+                margin-bottom: 5px;
+            }
+
+            .entry-list {
+                margin-left: 18px;
+                margin-bottom: 5px;
+            }
+
+            .entry-list li {
+                font-size: 9.2pt;
+                line-height: 1.35;
+                margin-bottom: 3px;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .language-line {
+                font-size: 9.2pt;
+                margin-bottom: 6px;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header with Contact Info -->
+        <header class="cv-header">
+            <div class="header-content">
+                <h1 class="header-name">Georgiana Şestac</h1>
+                <div class="header-title">Model Based Development Engineer</div>
+                <div class="contact-info">
+                    <span><strong>Email:</strong> <a href="mailto:g.filote@yahoo.com">g.filote@yahoo.com</a></span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Phone:</strong> +40 752 877 047</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Location:</strong> Iasi</span>
+                    <span class="contact-separator">|</span>
+                    <span><strong>Nationality:</strong> Romanian</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- IT-Knowledge -->
+        <section class="section">
+            <h2 class="section-title">IT-Knowledge</h2>
+            <div class="skills-group">
+                <span>Matlab, Simulink, C, SQL, Python, Image processing knowledge, MXAM, vSignalyzer, Polyspace, Stack Analyzer, Astree, TPT, Testwell CTC++, Polarion, Polarion4TKI, SVN, JFrog, Git &amp; GitHub, JSON, MoveIT, MS Office, CodeBeamer, Jira</span>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section">
+            <h2 class="section-title">Professional History | Professional Experience</h2>
+
+            <!-- Bertrandt Group -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Bertrandt Group</span> |
+                    <span class="entry-role">Model Based Development Engineer</span> |
+                    <span class="entry-date">12/2021 – Present</span>
+                </div>
+                <ul class="entry-list">
+                    <li>Analyzed and implemented two new functionalities: remote start and remote park assist</li>
+                    <li>Developed ASIL B and QM components using hand-coded (C language) and auto-coded modules (implemented in Simulink, code generated by TargetLink)</li>
+                    <li>Updated .dbc (DevMessages), dataset, and .mwb files (measurement values)</li>
+                    <li>Performed unit and integration testing in TPT (SiL)</li>
+                    <li>Unit testing in .json files (MiL) and SiL testing via ecu.test</li>
+                    <li>Implemented equivalence class tests in TPT</li>
+                    <li>Updated specifications (module and architecture level) in Polarion</li>
+                    <li>KPM and TR analysis</li>
+                    <li>Created a Python script to generate a report containing coverage tables for all modules</li>
+                    <li>Created a Python script to generate the Lobster report (linking module requirements – software requirements – system requirements – MiL tests – HiL tests)</li>
+                    <li>Ensured traceability in CodeBeamer</li>
+                    <li>Created Devdrops</li>
+                    <li>Created guidelines describing project-specific processes</li>
+                    <li>Mentored new colleagues</li>
+                </ul>
+            </div>
+
+            <!-- Amazon -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Amazon</span> |
+                    <span class="entry-role">Senior Compliance Associate with French</span> |
+                    <span class="entry-date">12/2020 – 11/2021</span>
+                </div>
+                <ul class="entry-list">
+                    <li>Made sure that Amazon transactions satisfy legal and safety requirements</li>
+                    <li>Created SQL queries used to extract data</li>
+                    <li>Created the pilot for the USA audit</li>
+                    <li>Coordinated regulated aspects of product transactions (import audit), involving analysis of product import documentation and flagging hazardous risks</li>
+                    <li>Checked both customs and financial documents</li>
+                    <li>Highlighted discrepancies when those two documents contained different information</li>
+                    <li>Mentored and provided support to new colleagues</li>
+                    <li>Was part of a project that aims to standardize the audit process</li>
+                </ul>
+            </div>
+
+            <!-- Expleo Group -->
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Expleo Group</span> |
+                    <span class="entry-role">Software Tester</span> |
+                    <span class="entry-date">09/2019 – 06/2020</span>
+                </div>
+                <ul class="entry-list">
+                    <li>Created test cases according to requirements</li>
+                    <li>Tested modules for the high beam and rear/front wiping and washing functions in MATLAB/Simulink</li>
+                    <li>Performed model-based development, maintaining and updating existing software according to requirements</li>
+                    <li>Performed defect analysis</li>
+                    <li>Mentored new colleagues and provided training for unit testing</li>
+                    <li>Created and reviewed internal documentation in English and French</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" style="break-before: page; page-break-before: always;">
+            <h2 class="section-title">School | Apprenticeship | Study</h2>
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">Faculty of Automatic Control and Computer Engineering, "Gheorghe Asachi" Technical University, Iasi</span> |
+                    <span class="entry-role">ENGINEERING DIPLOMA</span> |
+                    <span class="entry-date">10/2015 – 07/2019</span>
+                </div>
+                <p class="entry-lead">Thesis: Diagnosis of breast cancer by analyzing microscopic tissue images</p>
+            </div>
+            <div class="entry-item">
+                <div class="entry-header">
+                    <span class="entry-company">"Mihai Eminescu" National College, computer science and mathematics bilingual Romanian-French, Iasi</span> |
+                    <span class="entry-role">BACALAUREAT DIPLOMA</span> |
+                    <span class="entry-date">09/2011 – 09/2015</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages & Competencies -->
+        <section class="section">
+            <h2 class="section-title">Language skills &amp; Competencies</h2>
+            <div class="language-line">
+                <strong>Language skills:</strong> English: B2 Upper-Intermediate | French: B2 Upper-Intermediate | Romanian: Native
+            </div>
+            <ul class="entry-list">
+                <li><strong>Professional Know-how:</strong> Analytical Mindset, Prioritization skills, Attention to detail, Good communication skills, Problem solving, Working well under pressure</li>
+                <li><strong>Personal strengths:</strong> Ability to adapt to multicultural environments, Strong desire for continuous learning and growth, Team player, Friendliness, Mentoring skills, Open-mindedness, Positive mindset and openness to feedback</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
