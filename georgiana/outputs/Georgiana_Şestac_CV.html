@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G. Şestac — MBD Engineer CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sage-dark: #384c41;
+      --paper-bg: #ffffff;
+      --screen-bg: #e5e7eb;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      font-family: "Crimson Pro", Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      line-height: 1.35;
+      color: var(--sage-dark);
+      background-color: var(--screen-bg);
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .document {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 0;
+    }
+
+    .page {
+      display: grid;
+      grid-template-columns: 45% 55%;
+      width: 210mm;
+      height: 297mm;
+      background-color: var(--paper-bg);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.14);
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      background-color: var(--sage-dark);
+      color: #ffffff;
+      padding: 20mm 11mm 16mm 18mm;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cv-avatar-wrap {
+      width: 36mm;
+      height: 36mm;
+      border-radius: 9999px;
+      overflow: hidden;
+      background-color: #ffffff;
+      margin-bottom: 5mm;
+    }
+
+    .cv-avatar {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 65% 71%;
+        transform: scale(1.1);
+        transform-origin: center 95%;
+    }
+
+    .cv-name {
+      font-size: 24.5pt;
+      font-weight: 700;
+      line-height: 1.12;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .cv-title {
+      font-size: 15.5pt;
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-top: 1.5mm;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin-top: 5.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.6mm;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+      font-size: 10.6pt;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .contact-item a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-icon {
+      width: 11px;
+      height: 11px;
+      flex-shrink: 0;
+      fill: #ffffff;
+    }
+
+    /* Main Right Column */
+    .main {
+      background-color: var(--paper-bg);
+      color: var(--sage-dark);
+      padding: 20mm 16mm 16mm 13mm;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      font-size: 13pt;
+      font-weight: 700;
+      line-height: 1.24;
+      padding-bottom: 1.6mm;
+      margin-bottom: 4mm;
+      border-bottom: 1.5px solid currentColor;
+    }
+
+    .sidebar .section-heading {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+      margin-top: 9.5mm;
+    }
+
+    .page:nth-child(2) .sidebar .section-heading {
+      margin-top: 0;
+    }
+
+    .main > .section-heading {
+      color: var(--sage-dark);
+      border-bottom-color: var(--sage-dark);
+      margin-top: 0;
+    }
+
+    .main > section {
+      margin-top: 7.5mm;
+    }
+
+    .main > section > .section-heading {
+      color: var(--sage-dark);
+      border-bottom-color: var(--sage-dark);
+      margin-top: 0;
+    }
+
+    /* Education Entries */
+    .edu-entry {
+      margin-bottom: 4.5mm;
+      font-size: 10.8pt;
+      line-height: 1.33;
+    }
+
+    .edu-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .edu-institution {
+      font-style: italic;
+    }
+
+    .edu-dates {
+      margin-top: 0.8mm;
+    }
+
+    .edu-thesis {
+      margin-top: 0.8mm;
+    }
+
+    /* Experience Entries */
+    .job-entry {
+      margin-bottom: 4.2mm;
+    }
+
+    .job-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .job-header {
+      font-size: 11.1pt;
+      line-height: 1.28;
+      margin-bottom: 1.5mm;
+    }
+
+    .job-role {
+      font-weight: 700;
+    }
+
+    .job-company {
+      font-style: italic;
+    }
+
+    .job-dates {
+      display: block;
+      font-size: 10.6pt;
+      margin-top: 0.4mm;
+    }
+
+    /* Bullet Lists */
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 3.8mm;
+      font-size: 11pt;
+      line-height: 1.34;
+    }
+
+    .bullet-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0.2mm;
+      top: 0;
+      font-size: 11pt;
+      line-height: 1.34;
+    }
+
+    .sidebar .bullet-list {
+      gap: 2.05mm;
+    }
+
+    .sidebar .bullet-list li {
+      font-size: 10.8pt;
+      line-height: 1.28;
+    }
+
+    .main .language-list {
+      gap: 2.4mm;
+      margin-bottom: 1mm;
+    }
+
+    /* Know-how & Personal Strengths */
+    .bold-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3mm;
+    }
+
+    .bold-list li {
+      font-size: 11pt;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    @media print {
+      html, body {
+        background: none;
+      }
+
+      .document {
+        display: block;
+        padding: 0;
+        gap: 0;
+      }
+
+      .page {
+        box-shadow: none;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="document">
+    <!-- PAGE 1 -->
+    <section class="page" aria-label="Page 1">
+      <aside class="sidebar">
+        <header>
+          <div class="cv-avatar-wrap">
+            <img class="cv-avatar" src="avatar.jpg" alt="Georgiana Şestac">
+          </div>
+          <h1 class="cv-name">Georgiana Şestac</h1>
+          <p class="cv-title">Model Based Development Engineer</p>
+        </header>
+
+        <ul class="contact-list" aria-label="Contact details">
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v.8l-10 6.25L2 6.3V5.5Zm0 2.95v10.05A1.5 1.5 0 0 0 3.5 20h17a1.5 1.5 0 0 0 1.5-1.5V8.45l-9.47 5.92a1 1 0 0 1-1.06 0L2 8.45Z"/>
+            </svg>
+            <a href="mailto:g.filote@yahoo.com">g.filote@yahoo.com</a>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/>
+            </svg>
+            <a href="tel:+40752877047">+40 752 877 047</a>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/>
+            </svg>
+            <span>Iasi</span>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 3a1 1 0 0 1 1 1v1h8.5l.7 1.4H19a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-5.8l-.7-1.4H5V21a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1Z"/>
+            </svg>
+            <span>Romanian</span>
+          </li>
+        </ul>
+
+        <section aria-labelledby="edu-heading">
+          <h2 id="edu-heading" class="section-heading">School | Apprenticeship | Study</h2>
+
+          <div class="edu-entry">
+            <p>
+              <span class="edu-degree">ENGINEERING DIPLOMA</span>,
+              <span class="edu-institution">Faculty of Automatic Control and Computer Engineering, "Gheorghe Asachi" Technical University, Iasi</span>
+            </p>
+            <p class="edu-dates">10/2015 – 07/2019</p>
+            <p class="edu-thesis">Thesis: Diagnosis of breast cancer by analyzing the microscopic tissue images</p>
+          </div>
+
+          <div class="edu-entry">
+            <p>
+              <span class="edu-degree">BACALAUREAT DIPLOMA</span>,
+              <span class="edu-institution">"Mihai Eminescu" National College, computer science and mathematics bilingual Romanian-French, Iasi</span>
+            </p>
+            <p class="edu-dates">09/2011 – 09/2015</p>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <h2 class="section-heading">Professional History | Professional Experience</h2>
+
+        <article class="job-entry">
+          <header class="job-header">
+            <span class="job-role">Model Based Development Engineer</span>, <span class="job-company">Bertrandt Group</span>
+            <span class="job-dates">12/2021 – Present</span>
+          </header>
+          <ul class="bullet-list">
+            <li>Analyzed and implemented two new functionalities: remote start and remote park assist.</li>
+            <li>Developed of ASIL B and QM components on hand coded (C language) and auto coded modules (implemented in Simulink, code generated by targetLink)</li>
+            <li>Updated .dbc file (DevMessages), dataset and mwb file (measurements values)</li>
+            <li>Unit and integration testing level in TPT (SiL)</li>
+            <li>Unit testing in .json files (MiL) and SiL testing via ecu.test</li>
+            <li>Implemention of equivalence classes tests in TPT</li>
+            <li>Updated specifications (module and architecture level) in Polarion</li>
+            <li>KPM and TR analysis</li>
+            <li>Python script created that helps to generate a report containing all coverage tables of all modules</li>
+            <li>Python script created in order to generate Lobster report (link between module requirements - software requirements – system requirements – MiL tests – HiL tests)</li>
+            <li>Ensure good traceability in codebeamer</li>
+            <li>Devdrops creation</li>
+            <li>Guidelines creation which describes the specific project processes</li>
+            <li>Mentored new colleagues.</li>
+          </ul>
+        </article>
+
+        <article class="job-entry">
+          <header class="job-header">
+            <span class="job-role">Senior Compliance Associate with French</span>, <span class="job-company">Amazon</span>
+            <span class="job-dates">12/2020 – 11/2021</span>
+          </header>
+          <ul class="bullet-list">
+            <li>Made sure that Amazon transactions satisfy legal and safety requirements</li>
+            <li>Created SQL queries used to extract data</li>
+            <li>Created the pilot for the USA audit</li>
+            <li>Coordinated the aspects of product transactions that were regulated (import audit), this involved analysis and product import documentation and flagging hazardous risks</li>
+            <li>Checked both customs and financial documents</li>
+            <li>Highlighted errors if those two documents contain different information</li>
+            <li>Mentored and provided support to new colleagues</li>
+            <li>Was part of a project that aims to standardize the audit process</li>
+          </ul>
+        </article>
+      </main>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" aria-label="Page 2">
+      <aside class="sidebar">
+        <section aria-labelledby="it-heading">
+          <h2 id="it-heading" class="section-heading">IT-Knowledge</h2>
+          <ul class="bullet-list">
+            <li>Matlab</li>
+            <li>Simulink</li>
+            <li>C</li>
+            <li>SQL</li>
+            <li>Python</li>
+            <li>Image processing knowledge</li>
+            <li>MXAM</li>
+            <li>vSignalyzer</li>
+            <li>Polyspace</li>
+            <li>Stack Analyzer</li>
+            <li>Astree</li>
+            <li>TPT</li>
+            <li>Testwell CTC++</li>
+            <li>Polarion</li>
+            <li>Polarion4TKI</li>
+            <li>SVN</li>
+            <li>Jfrog</li>
+            <li>Git&amp;GitHub</li>
+            <li>JSON</li>
+            <li>MoveIT</li>
+            <li>MS Office</li>
+            <li>CodeBeamer</li>
+            <li>Jira</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main">
+        <article class="job-entry">
+          <header class="job-header">
+            <span class="job-role">Software Tester</span>, <span class="job-company">Expleo Group</span>
+            <span class="job-dates">09/2019 – 06/2020</span>
+          </header>
+          <ul class="bullet-list">
+            <li>Test cases created according to requirements</li>
+            <li>Tested modules for high beam function, rear and front wiping/washing function in MATLAB/SIMULINK</li>
+            <li>Model based development, maintain and update current software according to requirements</li>
+            <li>Defect analysis has been performed</li>
+            <li>Mentored new colleagues - training for unitary testing</li>
+            <li>Created and reviewed the internal documentation written in English and French</li>
+          </ul>
+        </article>
+
+        <section aria-labelledby="lang-heading">
+          <h2 id="lang-heading" class="section-heading">Language skills</h2>
+          <ul class="bullet-list language-list">
+            <li>English: B2 Upper-Intermediate</li>
+            <li>French: B2 Upper-Intermediate</li>
+            <li>Romanian: Native</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="knowhow-heading">
+          <h2 id="knowhow-heading" class="section-heading">Professional Know-how</h2>
+          <ul class="bold-list">
+            <li>Analytical Mindset</li>
+            <li>Prioritization skills</li>
+            <li>Attention to details</li>
+            <li>Good communication skills</li>
+            <li>Problem solving</li>
+            <li>Working well under pressure</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="strengths-heading">
+          <h2 id="strengths-heading" class="section-heading">Personal strengths</h2>
+          <ul class="bold-list">
+            <li>Ability to adapt to multicultural environments</li>
+            <li>Strong desire for continuous learning and growth</li>
+            <li>Team player</li>
+            <li>Friendliness</li>
+            <li>Mentoring skills</li>
+            <li>Open-Mindedness</li>
+            <li>Positive mindset and openness to feedback</li>
+          </ul>
+        </section>
+      </main>
+    </section>
+  </div>
+</body>
+</html>
